@@ -62,6 +62,10 @@ main > .button.filled, .goal-button { justify-self: stretch; }
 .stepper output { min-width: 30px; text-align: center; font-variant-numeric: tabular-nums; }
 .stepper .icon-button { width: 40px; color: var(--primary); }
 
+.search-row { display: flex; align-items: center; gap: 4px; margin-right: -10px; } .search-row .search { flex: 1; min-width: 0; }
+.search-row .icon-button { position: relative; } .badge { position: absolute; top: 3px; right: 2px; min-width: 18px; padding: 0 5px; border-radius: 9px; background: var(--primary); color: var(--on-primary); font-size: .72rem; line-height: 18px; text-align: center; }
+.chosen { background: var(--primary-soft); color: var(--on-soft); border-color: transparent; } .chosen .icon { margin: 0 -5px 0 2px; }
+
 /* Listy i karty */
 .row { display: flex; align-items: center; gap: 12px; min-height: 52px; width: 100%; color: inherit; }
 .row > span:first-of-type, .row > a { flex: 1; min-width: 0; }
@@ -117,6 +121,8 @@ dialog { margin: auto; width: min(92vw, 520px); max-height: none; border: 0; pad
 dialog::backdrop { background: rgb(0 0 0 / .45); }
 .dialog { border-radius: 24px; background: var(--bg); overflow: hidden; }
 .dialog form { display: flex; flex-direction: column; max-height: calc(100dvh - 48px - var(--safe-top) - var(--safe-bottom)); }
+.dialog .tall { height: calc(100dvh - 48px - var(--safe-top) - var(--safe-bottom)); } .tall .dialog-body { flex: 1; align-content: start; } .tall .dialog-actions { justify-content: space-between; } .tall .filled { flex: 1; }
+.filter-top { display: grid; gap: 8px; padding: 8px 20px 0; grid-template-columns: minmax(0, 1fr); }
 .dialog h2 { padding: 20px 20px 4px; font-size: 1.2rem; }
 .dialog-body { display: grid; grid-auto-rows: max-content; gap: 12px; padding: 8px 20px; overflow-y: auto; overscroll-behavior: contain; grid-template-columns: minmax(0, 1fr); } .dialog-body section h2, .dialog-body h3 { padding: 0; font-size: 1rem; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 4px; padding: 8px 12px 12px; }

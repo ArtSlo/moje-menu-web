@@ -1,9 +1,10 @@
 // Elementy znające dane Mojego Menu: nazwy, wartości odżywcze, koszty i okna wyboru.
 import { html, useState } from '../../vendor/preact-htm.js';
 import { number, count, matchesQuery, money, normalized, parseAmount, weight } from '../domain/text.js';
+import { ingredientUsage, withIngredients } from '../domain/meals.js';
 import { recipeNutrition, shoppingUnit, unitOf } from '../domain/model.js';
 import { allIngredients, allRecipes, ingredientIndex } from '../store.js';
-import { Button, DateField, Dialog, NumberField, Progress, SearchField, Select, openDialog } from './kit.js';
+import { Button, DateField, Dialog, Icon, NumberField, Progress, SearchField, Select, openDialog } from './kit.js';
 
 export const MEAL_NAMES = { BREAKFAST: 'Śniadanie', LUNCH: 'Obiad', DINNER: 'Kolacja', SNACK: 'Przekąska' };
 export const CATEGORY_NAMES = {
@@ -107,6 +108,51 @@ function Picker({ title, items, hint, create, close }) {
       ${!found.length && !canCreate && html`<p>Nic nie znaleziono.</p>`}
     <//>`;
 }
+function IngredientFilter({ recipes, initial, onChange, close }) {
+  const [query, setQuery] = useState('');
+  const [selected, setSelected] = useState(initial);
+  const found = withIngredients(recipes, selected);
+  const usage = ingredientUsage(found); // tylko składniki, które zostawią choć jeden przepis
+  const change = (next) => {
+    setSelected(next);
+    onChange(next);
+  };
+  const toggle = (id) => {
+    change(selected.includes(id) ? selected.filter((other) => other !== id) : [...selected, id]);
+    setQuery('');
+  };
+  const visible = allIngredients().filter((ingredient) => usage.has(ingredient.id) && matchesQuery(ingredient.name, query));
+  return html`
+    <form class="tall" onSubmit=${(e) => { e.preventDefault(); close(); }}>
+      <h2>Filtruj po składnikach</h2>
+      <div class="filter-top">
+        <${SearchField} value=${query} onChange=${setQuery} />
+        <${SelectedIngredients} ids=${selected} onRemove=${toggle} />
+      </div>
+      <div class="dialog-body">
+        <p class="small">Pokażemy przepisy, które mają wszystkie wybrane składniki. Liczba mówi, w ilu z nich jest dany składnik.</p>
+        <ul class="list">${visible.map((ingredient) => html`<li key=${ingredient.id}><label class="row check">
+          <input type="checkbox" checked=${selected.includes(ingredient.id)} onChange=${() => toggle(ingredient.id)} />
+          <span>${ingredient.name}</span><span class="value">${usage.get(ingredient.id)}</span></label></li>`)}</ul>
+        ${!visible.length && html`<p>Nic nie znaleziono.</p>`}
+      </div>
+      <div class="dialog-actions">
+        ${selected.length > 0 && html`<button type="button" class="button text" onClick=${() => change([])}>Wyczyść filtr</button>`}
+        <button type="submit" class="button filled">Pokaż przepisy (${found.length})</button>
+      </div>
+    </form>`;
+}
+/** Zwraca wybrane id. Zamknięcie okna w dowolny sposób zachowuje wybór. */
+export async function askIngredientFilter(recipes, initial) {
+  let chosen = initial;
+  await openDialog((close) => html`<${IngredientFilter} recipes=${recipes} initial=${initial} close=${close} onChange=${(ids) => { chosen = ids; }} />`);
+  return chosen;
+}
+/** Wybrane składniki; dotknięcie usuwa składnik z filtra. */
+export const SelectedIngredients = ({ ids, onRemove }) => ids.length > 0 && html`
+  <div class="chips">${ids.map((id) => html`<button key=${id} type="button" class="chip chosen" aria-label=${`Usuń z filtra: ${ingredientName(id)}`}
+    onClick=${() => onRemove(id)}>${ingredientName(id)}<${Icon} name="close" /></button>`)}</div>`;
+
 /** create pozwala zwrócić {create: nazwa} zamiast istniejącego składnika. */
 export const pickIngredient = ({ title = 'Wybierz składnik', create = false, except = new Set() } = {}) => openDialog((close) => html`
   <${Picker} title=${title} create=${create} close=${close} items=${allIngredients().filter((ingredient) => !except.has(ingredient.id))}

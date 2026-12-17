@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { count, findTimers, matchesQuery, money, number, parseAmount, recipeAmount, shoppingAmount, weight } from '../app/src/domain/text.js';
 import { addDays, dayLabel, isDate, weekStart } from '../app/src/domain/dates.js';
 import { consume, costOf, freshness, indexById, mergeBatches, recipeNutrition, withExpiry } from '../app/src/domain/model.js';
-import { fitPortions, rankByPantry, substitutions, suggestDay } from '../app/src/domain/meals.js';
+import { fitPortions, ingredientUsage, rankByPantry, substitutions, suggestDay, withIngredients } from '../app/src/domain/meals.js';
 import { addMissing, decodeList, encodeList, generateList, normalizeBarcode } from '../app/src/domain/shopping.js';
 import { batch, ingredient, item, recipe } from './fixtures.js';
 
@@ -23,6 +23,15 @@ test('liczby i ilości po polsku', () => {
 test('wyszukiwanie ignoruje polskie znaki i kolejność słów', () => {
   assert.ok(matchesQuery('Makaron ze ŚLIWKĄ i łososiem', 'lososiem sliwka'));
   assert.ok(!matchesQuery('Makaron', 'makaron ryż'));
+});
+
+test('filtr po składnikach: przepis musi mieć wszystkie wybrane', () => {
+  const both = recipe('oba', [item('cebula', 80), item('ryz', 100), item('cebula', 10, { section: 'Sos' })]);
+  const rice = recipe('ryz', [item('ryz', 100)]);
+  assert.deepEqual(withIngredients([both, rice], []), [both, rice]);
+  assert.deepEqual(withIngredients([both, rice], ['ryz', 'cebula']), [both]);
+  assert.deepEqual(withIngredients([both, rice], ['ryz', 'inny']), []);
+  assert.deepEqual([...ingredientUsage([both, rice])], [['cebula', 1], ['ryz', 2]]);
 });
 
 test('minutniki z opisu kroku', () => {

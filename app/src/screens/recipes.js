@@ -3,14 +3,14 @@ import { encodeBundle, shareRecipes } from '../domain/bundle.js';
 import * as change from '../domain/changes.js';
 import { dateLabel, today } from '../domain/dates.js';
 import { costOf, MEAL_TYPES, recipeNutrition, scaleNutrition, sumNutrition, nutritionFor, unique, unitOf } from '../domain/model.js';
-import { substitutions, substituteWith } from '../domain/meals.js';
+import { substitutions, substituteWith, withIngredients } from '../domain/meals.js';
 import { matchesQuery, money, normalized, number, recipeAmount } from '../domain/text.js';
 import { allRecipes, getState, ingredientIndex, photosOf, recipeIndex, update } from '../store.js';
 import {
-  Button, Chip, Dialog, Empty, Field, IconButton, Link, Menu, Screen, SearchField, Section, Select, Stepper, TextField,
+  Button, Chip, Dialog, Empty, Field, Icon, IconButton, Link, Menu, Screen, SearchField, Section, Select, Stepper, TextField,
   choose, confirm, confirmDelete, confirmDiscard, cx, html, openDialog, toast, useRemembered,
 } from '../ui/kit.js';
-import { AmountFields, MEAL_NAMES, amountInput, askDate, costText, detailsText, ingredientName, nutritionText, pickIngredient, recipeLine } from '../ui/menu.js';
+import { AmountFields, MEAL_NAMES, SelectedIngredients, amountInput, askDate, askIngredientFilter, costText, detailsText, ingredientName, nutritionText, pickIngredient, recipeLine } from '../ui/menu.js';
 import { InstallHint, Photo, deliverFile, importPhoto, pickFile, print } from '../ui/platform.js';
 import { go, leave, useGuard } from '../ui/router.js';
 
@@ -22,14 +22,24 @@ async function sendRecipes(recipes, name) {
 }
 
 export function RecipesScreen() {
-  const [filter, setFilter] = useRemembered('recipes', { query: '', type: null, favorites: false, tag: null });
+  const [filter, setFilter] = useRemembered('recipes', { query: '', type: null, favorites: false, tag: null, ingredients: [] });
   const [selected, setSelected] = useState(null);
   const set = (next) => setFilter({ ...filter, ...next });
   const recipes = allRecipes();
   const tags = knownTags();
-  const visible = recipes.filter((recipe) =>
+  const chosen = filter.ingredients.filter((id) => ingredientIndex().has(id));
+  const matching = recipes.filter((recipe) =>
     matchesQuery(recipe.name, filter.query) && (!filter.type || recipe.mealType === filter.type) &&
     (!filter.favorites || recipe.favorite) && (!filter.tag || recipe.tags.includes(filter.tag)));
+  const visible = withIngredients(matching, chosen);
+  const search = html`
+    <div class="search-row">
+      <${SearchField} value=${filter.query} onChange=${(query) => set({ query })} />
+      <button type="button" class="icon-button" aria-label=${chosen.length ? `Filtruj po składnikach, wybrano: ${chosen.length}` : 'Filtruj po składnikach'} title="Filtruj po składnikach"
+        aria-pressed=${String(chosen.length > 0)} onClick=${async () => set({ ingredients: await askIngredientFilter(matching, chosen) })}>
+        <${Icon} name="filter" />${chosen.length > 0 && html`<span class="badge">${chosen.length}</span>`}</button>
+    </div>
+    <${SelectedIngredients} ids=${chosen} onRemove=${(id) => set({ ingredients: chosen.filter((other) => other !== id) })} />`;
 
   if (selected) {
     return html`
@@ -38,7 +48,7 @@ export function RecipesScreen() {
           onClick=${() => sendRecipes(recipes.filter((recipe) => selected.includes(recipe.id)), 'przepisy')} />
         <${IconButton} icon="close" label="Zakończ wybieranie" onClick=${() => setSelected(null)} />`}
         footer=${html`<${Button} kind="filled" disabled=${!selected.length} onClick=${() => go('/zakupy/nowe', { przepisy: selected.join(',') })}>Utwórz listę zakupów<//>`}>
-        <${SearchField} value=${filter.query} onChange=${(query) => set({ query })} />
+        ${search}
         <ul class="list">${visible.map((recipe) => html`<li key=${recipe.id}><label class="row check">
           <input type="checkbox" checked=${selected.includes(recipe.id)} onChange=${() => setSelected(toggled(selected, recipe.id))} />
           <span>${recipe.name}<small>${recipeLine(recipe)}</small></span></label></li>`)}</ul>
@@ -55,7 +65,7 @@ export function RecipesScreen() {
       ${!recipes.length ? html`
         <${Empty} action=${html`<${Button} kind="filled" onClick=${() => go('/dane')}>Importuj z pliku<//>`}>Nie masz jeszcze przepisów. Dodaj własny przyciskiem + albo zaimportuj plik z przepisami.<//>
         <${InstallHint} />` : html`
-        <${SearchField} value=${filter.query} onChange=${(query) => set({ query })} />
+        ${search}
         <div class="chips">
           <${Chip} selected=${filter.favorites} onClick=${() => set({ favorites: !filter.favorites })}>Ulubione<//>
           ${MEAL_TYPES.map((type) => html`<${Chip} key=${type} selected=${filter.type === type} onClick=${() => set({ type: filter.type === type ? null : type })}>${MEAL_NAMES[type]}<//>`)}

@@ -11,6 +11,7 @@ const PATHS = {
   check: 'M5 12.5l4.5 4.5L19 7.5',
   more: 'M5 12h.01M12 12h.01M19 12h.01',
   search: 'M11 18a7 7 0 100-14 7 7 0 000 14zM20 20l-4-4',
+  filter: 'M4 7h16M7 12h10M10 17h4',
   edit: 'M4 20h4L19 9l-4-4L4 16zM13 7l4 4',
   trash: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5',
   share: 'M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1',

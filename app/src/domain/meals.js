@@ -193,3 +193,18 @@ export function fitPortions(perServing, goal, fixed = ZERO) {
     distance(addNutrition(fixed, sumNutrition(perServing.map((dish, i) => scaleNutrition(dish, servings[i])))), goal) +
       0.04 * servings.reduce((sum, value) => sum + Math.abs(value - 1), 0));
 }
+
+// --- Filtr po składnikach ---
+
+/** Przepisy, w których są wszystkie podane składniki. */
+export const withIngredients = (recipes, ids) =>
+  (ids.length ? recipes.filter((recipe) => ids.every((id) => recipe.items.some((item) => item.ingredientId === id))) : recipes);
+
+/** Mapa: id składnika -> w ilu przepisach występuje. */
+export function ingredientUsage(recipes) {
+  const usage = new Map();
+  for (const recipe of recipes) {
+    for (const id of new Set(recipe.items.map((item) => item.ingredientId))) usage.set(id, (usage.get(id) ?? 0) + 1);
+  }
+  return usage;
+}
