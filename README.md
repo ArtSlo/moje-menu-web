@@ -6,7 +6,7 @@ Plik z danymi i kody QR z listami są wspólne z natywną aplikacją na Androida
 
 ## Instalacja na iPhonie (iOS 16.4 lub nowszy)
 
-1. Otwórz adres aplikacji w **Safari** → Udostępnij → **Do ekranu początkowego**.
+1. Otwórz https://artslo.github.io/moje-menu-web/ w **Safari** → Udostępnij → **Do ekranu początkowego**.
 2. Uruchom ją z ikony i dopiero wtedy dodawaj dane: aplikacja z ikony ma osobną pamięć niż Safari.
 3. Dane z innego telefonu: tam „Eksport”, tutaj Przepisy → ⋯ → „Import, eksport i kopia danych” → Wybierz plik.
 
@@ -44,4 +44,9 @@ node --test
 - Zmiana reguł lub formatu pliku dotyczy obu aplikacji: modułu `:domain` i `app/src/domain/`.
 
 **Publikacja:** `.github/workflows/deploy.yml` po wypchnięciu na `main` uruchamia testy i publikuje `app/` na GitHub Pages
-(Settings → Pages → Source: GitHub Actions).
+(Settings → Pages → Source: GitHub Actions). Kod powstaje w prywatnym repozytorium `moje-menu`; do publicznego
+`moje-menu-web` trafia tylko katalog `web/`:
+
+```sh
+git push web "$(git subtree split --prefix=web main)":main
+```
