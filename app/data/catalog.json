@@ -1,0 +1,5502 @@
+{
+ "format": "moje-menu",
+ "version": 1,
+ "exportedAt": 0,
+ "ingredients": [
+  {
+   "id": "272a4db6-ec71-51b1-a6c4-e0f75f51ecd0",
+   "name": "Alpro sojowe wysokobiałkowe",
+   "category": "DRINKS",
+   "kcal": 49.0,
+   "protein": 5.0,
+   "carbs": 2.5,
+   "fat": 2.1,
+   "fiber": 0.6,
+   "sugar": 2.2,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "szklanka",
+     "grams": 250.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "a451e3c0-e05c-5d47-a608-39a1e1e13f12",
+   "name": "Awokado",
+   "category": "FRUITS",
+   "kcal": 160.0,
+   "protein": 2.0,
+   "carbs": 1.8,
+   "fat": 14.7,
+   "fiber": 6.7,
+   "sugar": 0.7,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 140
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "f2909248-1918-5099-b4e2-0d62df06c0a9",
+   "name": "Banan",
+   "category": "FRUITS",
+   "kcal": 95.0,
+   "protein": 1.0,
+   "carbs": 21.8,
+   "fat": 0.3,
+   "fiber": 2.0,
+   "sugar": 12.2,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 120.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "fdbe0a4b-f15f-5b91-a7ca-09d5f15c2168",
+   "name": "Batat",
+   "category": "VEGETABLES",
+   "kcal": 86.0,
+   "protein": 1.6,
+   "carbs": 17.1,
+   "fat": 0.1,
+   "fiber": 3.0,
+   "sugar": 4.2,
+   "salt": 0.14,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 250
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "adf799e0-7d6c-522b-83b7-adde0ad66d13",
+   "name": "Bazylia suszona",
+   "category": "SPICES",
+   "kcal": 251.0,
+   "protein": 23.0,
+   "carbs": 10.1,
+   "fat": 4.1,
+   "fiber": 37.7,
+   "sugar": 1.7,
+   "salt": 0.19,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 4.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "e6150be5-2db0-5a51-9c12-b0f5d393b5bd",
+   "name": "Bazylia świeża",
+   "category": "SPICES",
+   "kcal": 23.0,
+   "protein": 3.2,
+   "carbs": 1.1,
+   "fat": 0.6,
+   "fiber": 1.6,
+   "sugar": 0.3,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "garść",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ecdd8df6-09c8-5f13-9d8d-6108b872ff57",
+   "name": "Boczek parzony",
+   "category": "MEAT",
+   "kcal": 330.0,
+   "protein": 15.0,
+   "carbs": 0.5,
+   "fat": 30.0,
+   "fiber": 0.0,
+   "sugar": 0.5,
+   "salt": 2.2,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "39125b16-fb95-54ad-a615-cfa6259f11c6",
+   "name": "Borówki amerykańskie, świeże lub mrożone",
+   "category": "FRUITS",
+   "kcal": 57.0,
+   "protein": 0.7,
+   "carbs": 12.1,
+   "fat": 0.3,
+   "fiber": 2.4,
+   "sugar": 10.0,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "62baac16-b92f-5720-9e7d-27e27f9f2b1b",
+   "name": "Brokuł, świeży lub mrożony",
+   "category": "VEGETABLES",
+   "kcal": 31.0,
+   "protein": 3.0,
+   "carbs": 2.7,
+   "fat": 0.4,
+   "fiber": 2.6,
+   "sugar": 1.7,
+   "salt": 0.08,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "74ed58b4-eb7b-56bf-8889-6ad7458d3673",
+   "name": "Bulion warzywny (po rozrobieniu ze słoiczka)",
+   "category": "PRESERVES",
+   "kcal": 5.0,
+   "protein": 0.2,
+   "carbs": 0.6,
+   "fat": 0.2,
+   "fiber": 0.1,
+   "sugar": 0.4,
+   "salt": 0.9,
+   "units": [
+    {
+     "name": "szklanka",
+     "grams": 250.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "1c4f6af8-17d7-55b8-9043-7adbee8835a5",
+   "name": "Buraki, gotowane w wodzie",
+   "category": "VEGETABLES",
+   "kcal": 44.0,
+   "protein": 1.7,
+   "carbs": 8.0,
+   "fat": 0.2,
+   "fiber": 2.0,
+   "sugar": 8.0,
+   "salt": 0.19,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 100.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "15f1aef7-ab54-5a07-a7f6-ed8cf64a1636",
+   "name": "Bułka grahamka",
+   "category": "BREAD",
+   "kcal": 258.0,
+   "protein": 9.0,
+   "carbs": 50.0,
+   "fat": 1.7,
+   "fiber": 5.0,
+   "sugar": 2.5,
+   "salt": 1.1,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 70.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "b6b2838a-b1aa-5853-baa1-4e5061535e84",
+   "name": "Bułka tarta",
+   "category": "BREAD",
+   "kcal": 360.0,
+   "protein": 11.0,
+   "carbs": 72.0,
+   "fat": 2.5,
+   "fiber": 4.5,
+   "sugar": 4.0,
+   "salt": 1.3,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "fe453010-315b-578e-a8af-a72cd6f1b3f9",
+   "name": "Bułka wysokobiałkowa Biedronka/Lidl",
+   "category": "BREAD",
+   "kcal": 255.0,
+   "protein": 21.0,
+   "carbs": 23.0,
+   "fat": 7.0,
+   "fiber": 9.0,
+   "sugar": 2.5,
+   "salt": 1.1,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 80.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "e5861db4-0a4e-5b6a-926d-bc5b07cf6831",
+   "name": "Cebula",
+   "category": "VEGETABLES",
+   "kcal": 33.0,
+   "protein": 1.4,
+   "carbs": 5.2,
+   "fat": 0.4,
+   "fiber": 1.7,
+   "sugar": 5.0,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 80.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "0f29e1aa-e855-5f27-a0b9-5cd0d5ec041a",
+   "name": "Cebula czerwona",
+   "category": "VEGETABLES",
+   "kcal": 33.0,
+   "protein": 1.4,
+   "carbs": 5.2,
+   "fat": 0.4,
+   "fiber": 1.7,
+   "sugar": 5.0,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 80
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "7f2d4786-f24b-5ef8-877e-d9c9397978ed",
+   "name": "Cebula dymka",
+   "category": "VEGETABLES",
+   "kcal": 32.0,
+   "protein": 1.8,
+   "carbs": 4.7,
+   "fat": 0.2,
+   "fiber": 2.6,
+   "sugar": 2.3,
+   "salt": 0.04,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "f57a8bdc-41e9-51ec-a65b-33dbbb1fcd36",
+   "name": "Chleb żytni razowy",
+   "category": "BREAD",
+   "kcal": 225.0,
+   "protein": 6.0,
+   "carbs": 43.0,
+   "fat": 1.7,
+   "fiber": 8.4,
+   "sugar": 3.0,
+   "salt": 1.2,
+   "units": [
+    {
+     "name": "kromka",
+     "grams": 30.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d3e0fa4a-9d04-5200-a938-cea87bf4b08a",
+   "name": "Chrzan (tarty)",
+   "category": "SAUCES",
+   "kcal": 81.0,
+   "protein": 4.5,
+   "carbs": 10.8,
+   "fat": 0.6,
+   "fiber": 5.0,
+   "sugar": 8.0,
+   "salt": 1.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "91c7ba57-7daa-50fc-a58f-c6873a458fc2",
+   "name": "Cukinia",
+   "category": "VEGETABLES",
+   "kcal": 17.0,
+   "protein": 1.2,
+   "carbs": 2.2,
+   "fat": 0.3,
+   "fiber": 1.0,
+   "sugar": 2.0,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 200.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "1491630c-944b-589a-b48d-eed2174912dc",
+   "name": "Curry przyprawa",
+   "category": "SPICES",
+   "kcal": 325.0,
+   "protein": 14.3,
+   "carbs": 2.6,
+   "fat": 14.0,
+   "fiber": 53.2,
+   "sugar": 2.6,
+   "salt": 0.13,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 4.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "87b64fad-cabe-5bbd-9f9f-bcc43c2edfd6",
+   "name": "Cynamon mielony",
+   "category": "SPICES",
+   "kcal": 247.0,
+   "protein": 4.0,
+   "carbs": 27.5,
+   "fat": 1.2,
+   "fiber": 53.1,
+   "sugar": 2.2,
+   "salt": 0.03,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 4.0
+    },
+    {
+     "name": "szczypta",
+     "grams": 1.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "3f7aa6fb-8f93-53b8-9a81-76c905cac3f0",
+   "name": "Czarnuszka",
+   "category": "SPICES",
+   "kcal": 480.0,
+   "protein": 17.0,
+   "carbs": 30.0,
+   "fat": 33.0,
+   "fiber": 22.0,
+   "sugar": 2.0,
+   "salt": 0.2,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "a9f58e87-858a-57b4-8d32-190cb09a3a72",
+   "name": "Czekolada gorzka 70%",
+   "category": "SWEETS",
+   "kcal": 598.0,
+   "protein": 7.8,
+   "carbs": 35.0,
+   "fat": 42.6,
+   "fiber": 10.9,
+   "sugar": 28.0,
+   "salt": 0.05,
+   "units": [
+    {
+     "name": "kostka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ae360f0c-c750-5a84-b700-6c44bf7745bf",
+   "name": "Czosnek granulowany",
+   "category": "SPICES",
+   "kcal": 331.0,
+   "protein": 16.6,
+   "carbs": 63.7,
+   "fat": 0.7,
+   "fiber": 9.0,
+   "sugar": 2.4,
+   "salt": 0.15,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "71b1e4c4-f82f-525e-b455-3fbe54db2ff0",
+   "name": "Czosnek świeży",
+   "category": "VEGETABLES",
+   "kcal": 149.0,
+   "protein": 6.4,
+   "carbs": 28.5,
+   "fat": 0.5,
+   "fiber": 2.1,
+   "sugar": 1.0,
+   "salt": 0.04,
+   "units": [
+    {
+     "name": "ząbek",
+     "grams": 6.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "196a82ca-c6c2-557d-8409-1358254357d5",
+   "name": "Daktyle, suszone",
+   "category": "FRUITS",
+   "kcal": 282.0,
+   "protein": 2.5,
+   "carbs": 66.0,
+   "fat": 0.4,
+   "fiber": 8.0,
+   "sugar": 63.0,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9b63fde9-aca5-5daf-aab1-8675ed277af4",
+   "name": "Dynia świeża lub mrożona",
+   "category": "VEGETABLES",
+   "kcal": 28.0,
+   "protein": 1.3,
+   "carbs": 4.9,
+   "fat": 0.3,
+   "fiber": 2.8,
+   "sugar": 2.8,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "ee6e772e-7151-5645-9038-7c0277231227",
+   "name": "Dżem jagodowy",
+   "category": "SWEETS",
+   "kcal": 160.0,
+   "protein": 0.4,
+   "carbs": 38.0,
+   "fat": 0.2,
+   "fiber": 1.2,
+   "sugar": 36.0,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ad15edac-e0f1-50eb-8394-9b4e3bfd14cd",
+   "name": "Dżem morelowy",
+   "category": "SWEETS",
+   "kcal": 160.0,
+   "protein": 0.4,
+   "carbs": 38.0,
+   "fat": 0.2,
+   "fiber": 1.0,
+   "sugar": 36.0,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 16.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d32f3f09-0d38-5ca4-93ec-c4c64a63a810",
+   "name": "Dżem wiśniowy",
+   "category": "SWEETS",
+   "kcal": 160.0,
+   "protein": 0.4,
+   "carbs": 38.0,
+   "fat": 0.2,
+   "fiber": 1.0,
+   "sugar": 36.0,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "2348354b-446d-5e31-8e1c-de982d7ebd34",
+   "name": "Dżem z czarnych porzeczek",
+   "category": "SWEETS",
+   "kcal": 160.0,
+   "protein": 0.4,
+   "carbs": 38.0,
+   "fat": 0.2,
+   "fiber": 2.5,
+   "sugar": 36.0,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "afb9f6e4-8009-5d4a-bc2f-773dd25a3b49",
+   "name": "Erytrol",
+   "category": "SWEETS",
+   "kcal": 0.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ec934bd4-9ec7-5351-9ee4-37a8b662d996",
+   "name": "Filet wędzony z piersi kurczaka",
+   "category": "MEAT",
+   "kcal": 105.0,
+   "protein": 21.0,
+   "carbs": 1.0,
+   "fat": 1.8,
+   "fiber": 0.0,
+   "sugar": 0.8,
+   "salt": 2.0,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "5e8d80c7-1fd9-547a-8331-8c5f523a6e75",
+   "name": "Gruszka",
+   "category": "FRUITS",
+   "kcal": 58.0,
+   "protein": 0.6,
+   "carbs": 12.3,
+   "fat": 0.2,
+   "fiber": 3.1,
+   "sugar": 9.8,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 130
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "6f941462-64b2-5eec-95d0-510856505560",
+   "name": "Hummus",
+   "category": "PRESERVES",
+   "kcal": 250.0,
+   "protein": 7.0,
+   "carbs": 10.0,
+   "fat": 19.0,
+   "fiber": 5.0,
+   "sugar": 1.0,
+   "salt": 1.1,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "26265755-81a2-52b3-b0cd-90e972bb5b83",
+   "name": "Imbir",
+   "category": "VEGETABLES",
+   "kcal": 80.0,
+   "protein": 1.8,
+   "carbs": 15.8,
+   "fat": 0.8,
+   "fiber": 2.0,
+   "sugar": 1.7,
+   "salt": 0.03,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "6fa7686d-05df-52cd-9a07-f8953b85689f",
+   "name": "Jabłko",
+   "category": "FRUITS",
+   "kcal": 50.0,
+   "protein": 0.4,
+   "carbs": 10.1,
+   "fat": 0.4,
+   "fiber": 2.0,
+   "sugar": 10.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 150.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "a127ae89-09ea-5896-b7a4-220c1f5ed4ac",
+   "name": "Jajko kurze całe",
+   "category": "DAIRY",
+   "kcal": 140.0,
+   "protein": 12.5,
+   "carbs": 0.6,
+   "fat": 9.7,
+   "fiber": 0.0,
+   "sugar": 0.4,
+   "salt": 0.36,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 56.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "af0440c5-e40c-59a5-af9d-95b9c16f933a",
+   "name": "Jogurt naturalny 2%",
+   "category": "DAIRY",
+   "kcal": 60.0,
+   "protein": 4.3,
+   "carbs": 6.2,
+   "fat": 2.0,
+   "fiber": 0.0,
+   "sugar": 6.0,
+   "salt": 0.14,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "0ec49f55-5a15-5598-b117-d10a489d698a",
+   "name": "Jogurt skyr",
+   "category": "DAIRY",
+   "kcal": 64.0,
+   "protein": 12.0,
+   "carbs": 4.1,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 4.1,
+   "salt": 0.11,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 150.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "283e4bff-38c3-528d-9c38-2b99c434da7d",
+   "name": "Jogurt skyr sojowy",
+   "category": "DAIRY",
+   "kcal": 65.0,
+   "protein": 7.0,
+   "carbs": 2.0,
+   "fat": 3.0,
+   "fiber": 0.8,
+   "sugar": 1.8,
+   "salt": 0.25,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "aea5a320-513a-5a09-96b6-27301f4b291c",
+   "name": "Kakao gorzkie",
+   "category": "SWEETS",
+   "kcal": 330.0,
+   "protein": 22.0,
+   "carbs": 14.0,
+   "fat": 14.0,
+   "fiber": 30.0,
+   "sugar": 1.0,
+   "salt": 0.05,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "0d659565-5091-5451-a4dc-193884715c89",
+   "name": "Kapusta biała",
+   "category": "VEGETABLES",
+   "kcal": 33.0,
+   "protein": 1.7,
+   "carbs": 4.9,
+   "fat": 0.2,
+   "fiber": 2.5,
+   "sugar": 3.2,
+   "salt": 0.05,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "fb606d49-13fc-5791-95e9-73dd36bf42ab",
+   "name": "Kapusta kiszona",
+   "category": "PRESERVES",
+   "kcal": 16.0,
+   "protein": 1.1,
+   "carbs": 1.4,
+   "fat": 0.2,
+   "fiber": 2.9,
+   "sugar": 1.4,
+   "salt": 1.5,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "2ec82900-2544-5209-aa68-142e0273d3cd",
+   "name": "Kasza jęczmienna pęczak",
+   "category": "GRAINS",
+   "kcal": 347.0,
+   "protein": 8.9,
+   "carbs": 70.0,
+   "fat": 2.0,
+   "fiber": 9.0,
+   "sugar": 0.8,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "a41464b3-ef18-5802-bcf5-d23d7918d16b",
+   "name": "Kasza manna",
+   "category": "GRAINS",
+   "kcal": 353.0,
+   "protein": 9.9,
+   "carbs": 73.0,
+   "fat": 1.3,
+   "fiber": 2.5,
+   "sugar": 1.0,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "acf177d9-b653-5c26-8d83-a64cac549cc9",
+   "name": "Ketchup",
+   "category": "SAUCES",
+   "kcal": 100.0,
+   "protein": 1.2,
+   "carbs": 23.0,
+   "fat": 0.1,
+   "fiber": 0.8,
+   "sugar": 22.0,
+   "salt": 2.0,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "33e7e38f-ae18-5098-ae3c-e70385e4f289",
+   "name": "Kiełki rzodkiewki",
+   "category": "VEGETABLES",
+   "kcal": 43.0,
+   "protein": 3.8,
+   "carbs": 3.6,
+   "fat": 2.5,
+   "fiber": 1.9,
+   "sugar": 2.0,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "33f2d4f2-7a0a-56e8-9db4-6eeb46b63cc1",
+   "name": "Kiwi",
+   "category": "FRUITS",
+   "kcal": 60.0,
+   "protein": 0.9,
+   "carbs": 11.8,
+   "fat": 0.5,
+   "fiber": 2.1,
+   "sugar": 9.0,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 75.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "229fbce6-438f-511b-8dca-c95ea5b35be1",
+   "name": "Kolendra świeża",
+   "category": "SPICES",
+   "kcal": 23.0,
+   "protein": 2.1,
+   "carbs": 0.9,
+   "fat": 0.5,
+   "fiber": 2.8,
+   "sugar": 0.9,
+   "salt": 0.12,
+   "units": [
+    {
+     "name": "garść",
+     "grams": 4.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "b511378d-d987-52b5-a7bf-6a3797cb8e05",
+   "name": "Koncentrat pomidorowy 30%",
+   "category": "PRESERVES",
+   "kcal": 100.0,
+   "protein": 5.0,
+   "carbs": 16.0,
+   "fat": 0.5,
+   "fiber": 4.0,
+   "sugar": 14.0,
+   "salt": 0.15,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 25.0
+    },
+    {
+     "name": "łyżeczka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "207eab73-28b8-563a-a0f2-aa7c277f8171",
+   "name": "Koper posiekany",
+   "category": "SPICES",
+   "kcal": 43.0,
+   "protein": 3.5,
+   "carbs": 4.9,
+   "fat": 1.1,
+   "fiber": 2.1,
+   "sugar": 1.5,
+   "salt": 0.15,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 4.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "35a03f23-ec06-5fb8-a30d-5dd992cd8b3d",
+   "name": "Ksylitol",
+   "category": "SWEETS",
+   "kcal": 240.0,
+   "protein": 0.0,
+   "carbs": 99.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "0a7bb4e0-24a0-5c95-bee4-825803d3b704",
+   "name": "Kukurydza konserwowa",
+   "category": "PRESERVES",
+   "kcal": 90.0,
+   "protein": 2.9,
+   "carbs": 16.0,
+   "fat": 1.4,
+   "fiber": 2.5,
+   "sugar": 6.0,
+   "salt": 0.5,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 20.0
+    },
+    {
+     "name": "opakowanie",
+     "grams": 240.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "b6eb1547-0c98-51d8-b013-636fbb64c967",
+   "name": "Kumin",
+   "category": "SPICES",
+   "kcal": 375.0,
+   "protein": 17.8,
+   "carbs": 33.7,
+   "fat": 22.3,
+   "fiber": 10.5,
+   "sugar": 2.2,
+   "salt": 0.42,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "37675652-b5af-5142-8c64-2539345d0c2d",
+   "name": "Kurki",
+   "category": "VEGETABLES",
+   "kcal": 32.0,
+   "protein": 1.5,
+   "carbs": 3.1,
+   "fat": 0.5,
+   "fiber": 3.8,
+   "sugar": 1.2,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "83f4520c-62f8-5a6e-a4c0-0f24227d6e64",
+   "name": "Limonka",
+   "category": "FRUITS",
+   "kcal": 30.0,
+   "protein": 0.7,
+   "carbs": 7.7,
+   "fat": 0.2,
+   "fiber": 2.8,
+   "sugar": 1.7,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 70.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "180993c0-18e1-5d5a-9422-ec4ffc61c9f4",
+   "name": "Liść laurowy",
+   "category": "SPICES",
+   "kcal": 313.0,
+   "protein": 7.6,
+   "carbs": 48.7,
+   "fat": 8.4,
+   "fiber": 26.3,
+   "sugar": 2.0,
+   "salt": 0.06,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 1.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "59903ab0-d7aa-57cb-be35-89336fb1ab6e",
+   "name": "Lubczyk",
+   "category": "SPICES",
+   "kcal": 250.0,
+   "protein": 15.0,
+   "carbs": 30.0,
+   "fat": 3.0,
+   "fiber": 25.0,
+   "sugar": 5.0,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "258f5f19-1775-5c69-8160-99b260c4b5d1",
+   "name": "Majeranek",
+   "category": "SPICES",
+   "kcal": 271.0,
+   "protein": 12.7,
+   "carbs": 20.3,
+   "fat": 7.0,
+   "fiber": 40.3,
+   "sugar": 4.1,
+   "salt": 0.19,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 4.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "44de859c-20c5-57da-8fd9-a1337da3c35c",
+   "name": "Majonez",
+   "category": "SAUCES",
+   "kcal": 700.0,
+   "protein": 1.3,
+   "carbs": 2.5,
+   "fat": 76.0,
+   "fiber": 0.0,
+   "sugar": 1.5,
+   "salt": 1.2,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "02453f54-a295-50f8-a8b0-5da551cdf083",
+   "name": "Majonez light",
+   "category": "SAUCES",
+   "kcal": 300.0,
+   "protein": 0.7,
+   "carbs": 9.0,
+   "fat": 29.0,
+   "fiber": 0.5,
+   "sugar": 4.0,
+   "salt": 1.7,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ed9607c3-808f-59d9-86f5-b6710b77bc09",
+   "name": "Majonez wegański",
+   "category": "SAUCES",
+   "kcal": 600.0,
+   "protein": 0.5,
+   "carbs": 4.0,
+   "fat": 65.0,
+   "fiber": 0.2,
+   "sugar": 2.0,
+   "salt": 1.3,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 30.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "59e03596-0730-564b-a99a-bc260bdc1ff0",
+   "name": "Makaron Go Vege Penne 100% z zielonego groszku",
+   "category": "GRAINS",
+   "kcal": 334.0,
+   "protein": 22.0,
+   "carbs": 49.0,
+   "fat": 2.0,
+   "fiber": 15.0,
+   "sugar": 3.0,
+   "salt": 0.05,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "7944b792-7614-530b-831a-5940a1795b06",
+   "name": "Makaron do ramenu (suchy)",
+   "category": "GRAINS",
+   "kcal": 350.0,
+   "protein": 11.0,
+   "carbs": 72.0,
+   "fat": 1.5,
+   "fiber": 3.0,
+   "sugar": 2.0,
+   "salt": 1.5,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "d4b36f3c-d281-5ca1-a0ad-c993fcb99eff",
+   "name": "Makaron pełnoziarnisty",
+   "category": "GRAINS",
+   "kcal": 348.0,
+   "protein": 13.0,
+   "carbs": 64.0,
+   "fat": 2.5,
+   "fiber": 8.0,
+   "sugar": 3.0,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "a6346af1-15ed-51a6-a87f-cf19878ef94e",
+   "name": "Makaron spaghetti pełnoziarnisty",
+   "category": "GRAINS",
+   "kcal": 348.0,
+   "protein": 13.0,
+   "carbs": 64.0,
+   "fat": 2.5,
+   "fiber": 8.0,
+   "sugar": 3.0,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "3f3bcf16-47dd-5d4e-9377-b7dfa72bbfe5",
+   "name": "Makrela wędzona",
+   "category": "FISH",
+   "kcal": 222.0,
+   "protein": 20.7,
+   "carbs": 0.0,
+   "fat": 15.5,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 2.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9bfe6dcc-95d9-533d-80ef-3e515c1e7517",
+   "name": "Maliny świeże lub mrożone",
+   "category": "FRUITS",
+   "kcal": 38.0,
+   "protein": 1.3,
+   "carbs": 5.3,
+   "fat": 0.3,
+   "fiber": 6.7,
+   "sugar": 4.6,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "777d550c-854c-58af-af11-1954fb621a3c",
+   "name": "Mango świeże lub mrożone",
+   "category": "FRUITS",
+   "kcal": 65.0,
+   "protein": 0.6,
+   "carbs": 13.5,
+   "fat": 0.3,
+   "fiber": 1.7,
+   "sugar": 13.0,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "a1d5f04a-36c3-5a66-86ca-d18ac88bc3fa",
+   "name": "Marchew",
+   "category": "VEGETABLES",
+   "kcal": 33.0,
+   "protein": 1.0,
+   "carbs": 5.1,
+   "fat": 0.2,
+   "fiber": 3.6,
+   "sugar": 5.0,
+   "salt": 0.17,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 80.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "cb19f4c3-827b-5dc6-b55c-c926196d06c0",
+   "name": "Masło extra",
+   "category": "FATS",
+   "kcal": 748.0,
+   "protein": 0.7,
+   "carbs": 0.7,
+   "fat": 82.5,
+   "fiber": 0.0,
+   "sugar": 0.7,
+   "salt": 0.03,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d8470ecb-9a44-536d-95e5-34d37086106c",
+   "name": "Masło orzechowe",
+   "category": "NUTS",
+   "kcal": 610.0,
+   "protein": 26.0,
+   "carbs": 14.0,
+   "fat": 50.0,
+   "fiber": 7.0,
+   "sugar": 6.0,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "6a4e20aa-8633-576f-94e1-24c9c2a788a9",
+   "name": "Mieszanka meksykańska Hortex",
+   "category": "FROZEN",
+   "kcal": 65.0,
+   "protein": 3.0,
+   "carbs": 10.0,
+   "fat": 0.7,
+   "fiber": 3.5,
+   "sugar": 4.0,
+   "salt": 0.05,
+   "units": [
+    {
+     "name": "porcja",
+     "grams": 100.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "78746093-0db1-5b67-898e-5a4ff0044a4c",
+   "name": "Mieszanka orzechów",
+   "category": "NUTS",
+   "kcal": 620.0,
+   "protein": 18.0,
+   "carbs": 14.0,
+   "fat": 54.0,
+   "fiber": 7.5,
+   "sugar": 5.0,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "570a7405-0022-5d7a-b439-02fc536fec99",
+   "name": "Migdały",
+   "category": "NUTS",
+   "kcal": 604.0,
+   "protein": 20.0,
+   "carbs": 7.6,
+   "fat": 52.0,
+   "fiber": 12.9,
+   "sugar": 4.4,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "55e18ccc-714f-5522-95ea-dd30ba1bf7ad",
+   "name": "Miks sałat",
+   "category": "VEGETABLES",
+   "kcal": 17.0,
+   "protein": 1.5,
+   "carbs": 1.6,
+   "fat": 0.2,
+   "fiber": 1.5,
+   "sugar": 1.0,
+   "salt": 0.05,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "3fac6f75-8396-54bc-b186-7ef305cc0018",
+   "name": "Miód",
+   "category": "SWEETS",
+   "kcal": 324.0,
+   "protein": 0.3,
+   "carbs": 79.5,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 79.0,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 12.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "7814f3d9-8daf-5e54-860b-c8c74f9e2571",
+   "name": "Mięso mielone wieprzowe (z łopatki)",
+   "category": "MEAT",
+   "kcal": 157.0,
+   "protein": 20.0,
+   "carbs": 0.0,
+   "fat": 8.5,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.16,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "3296a448-0ce7-54e3-addd-5feca274dabc",
+   "name": "Mięso mielone z indyka",
+   "category": "MEAT",
+   "kcal": 145.0,
+   "protein": 20.0,
+   "carbs": 0.0,
+   "fat": 7.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.18,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "8d5728bd-37a2-54f4-a003-daa57c4674f1",
+   "name": "Mięso mielone z kurczaka",
+   "category": "MEAT",
+   "kcal": 143.0,
+   "protein": 18.0,
+   "carbs": 0.0,
+   "fat": 8.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.18,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "ae5354a3-8206-5bc0-8a41-5c1d7e96800b",
+   "name": "Mięso z piersi indyka",
+   "category": "MEAT",
+   "kcal": 107.0,
+   "protein": 24.0,
+   "carbs": 0.0,
+   "fat": 1.2,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.15,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9d595e43-3942-5a36-88a7-1fb0b3fd4767",
+   "name": "Mięso z piersi kurczaka",
+   "category": "MEAT",
+   "kcal": 110.0,
+   "protein": 23.0,
+   "carbs": 0.0,
+   "fat": 1.9,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.13,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "a8fa3f5d-1898-5b38-b351-705c9f83ab4d",
+   "name": "Mięta",
+   "category": "SPICES",
+   "kcal": 44.0,
+   "protein": 3.8,
+   "carbs": 5.3,
+   "fat": 0.7,
+   "fiber": 6.8,
+   "sugar": 0.5,
+   "salt": 0.08,
+   "units": [
+    {
+     "name": "garść",
+     "grams": 2.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "103eeac3-0643-5c19-987f-e4399fd1bdf8",
+   "name": "Mleko 1,5%",
+   "category": "DAIRY",
+   "kcal": 47.0,
+   "protein": 3.4,
+   "carbs": 5.0,
+   "fat": 1.5,
+   "fiber": 0.0,
+   "sugar": 5.0,
+   "salt": 0.11,
+   "units": [
+    {
+     "name": "szklanka",
+     "grams": 250.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "0f65bf6c-5919-58ba-8896-e2ea0ac1560b",
+   "name": "Mleko migdałowe",
+   "category": "DRINKS",
+   "kcal": 24.0,
+   "protein": 0.5,
+   "carbs": 3.0,
+   "fat": 1.1,
+   "fiber": 0.2,
+   "sugar": 2.9,
+   "salt": 0.13,
+   "units": [
+    {
+     "name": "szklanka",
+     "grams": 250.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "65d3a62f-44a6-5c60-a582-e328b209e1a5",
+   "name": "Mleko wysokobiałkowe 0.5% Mlekovita",
+   "category": "DAIRY",
+   "kcal": 50.0,
+   "protein": 6.0,
+   "carbs": 5.3,
+   "fat": 0.5,
+   "fiber": 0.0,
+   "sugar": 5.3,
+   "salt": 0.12,
+   "units": [
+    {
+     "name": "szklanka",
+     "grams": 250.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "3e560c3f-7d7a-5409-a54b-828d616b96ec",
+   "name": "Musztarda",
+   "category": "SAUCES",
+   "kcal": 110.0,
+   "protein": 5.5,
+   "carbs": 7.0,
+   "fat": 6.4,
+   "fiber": 3.5,
+   "sugar": 5.0,
+   "salt": 3.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "22182919-f56e-59a8-9aa4-36fc453234b6",
+   "name": "Mąka pszenna pełnoziarnista",
+   "category": "GRAINS",
+   "kcal": 340.0,
+   "protein": 13.0,
+   "carbs": 60.0,
+   "fat": 2.5,
+   "fiber": 10.7,
+   "sugar": 0.5,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "25b68a2c-d960-5348-bdad-66563a1c8699",
+   "name": "Nasiona chia",
+   "category": "NUTS",
+   "kcal": 444.0,
+   "protein": 17.0,
+   "carbs": 7.7,
+   "fat": 31.0,
+   "fiber": 34.4,
+   "sugar": 0.5,
+   "salt": 0.04,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "680a77aa-ea39-5552-8eba-1729f23f96c1",
+   "name": "Natka pietruszki posiekana",
+   "category": "SPICES",
+   "kcal": 49.0,
+   "protein": 4.4,
+   "carbs": 4.8,
+   "fat": 0.4,
+   "fiber": 4.2,
+   "sugar": 0.9,
+   "salt": 0.14,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "5e3de6c6-7877-59d7-86de-8c3ff4e5eae6",
+   "name": "Ocet",
+   "category": "SAUCES",
+   "kcal": 20.0,
+   "protein": 0.0,
+   "carbs": 0.6,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 0.1,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "3014aee3-9dee-531a-9c91-a49772b41b40",
+   "name": "Ocet balsamiczny",
+   "category": "SAUCES",
+   "kcal": 88.0,
+   "protein": 0.5,
+   "carbs": 17.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 15.0,
+   "salt": 0.06,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ea5cfddc-f8c0-5d3d-ba54-3a2fb2b2f172",
+   "name": "Ocet jabłkowy",
+   "category": "SAUCES",
+   "kcal": 21.0,
+   "protein": 0.0,
+   "carbs": 0.9,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 0.4,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "adb2199e-ce8e-5e98-9af0-2a2403a44319",
+   "name": "Ocet ryżowy",
+   "category": "SAUCES",
+   "kcal": 20.0,
+   "protein": 0.0,
+   "carbs": 0.8,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 0.4,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "79b28222-982a-50ee-a344-6cb7c9bb6378",
+   "name": "Odżywka białkowa",
+   "category": "OTHER",
+   "kcal": 385.0,
+   "protein": 76.0,
+   "carbs": 8.0,
+   "fat": 5.5,
+   "fiber": 1.0,
+   "sugar": 5.0,
+   "salt": 0.6,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "9186934a-7a26-58ac-ad4a-8e239af81d28",
+   "name": "Ogórek kiszony",
+   "category": "PRESERVES",
+   "kcal": 12.0,
+   "protein": 1.0,
+   "carbs": 1.4,
+   "fat": 0.1,
+   "fiber": 1.0,
+   "sugar": 1.2,
+   "salt": 2.2,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 50.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "797dfa55-177d-5058-a534-ea2df123f5b2",
+   "name": "Ogórek konserwowy",
+   "category": "PRESERVES",
+   "kcal": 30.0,
+   "protein": 0.7,
+   "carbs": 6.0,
+   "fat": 0.1,
+   "fiber": 1.0,
+   "sugar": 5.5,
+   "salt": 1.3,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 50.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "dc75bee8-5796-52e2-9fb7-8b3a51723475",
+   "name": "Ogórek małosolny",
+   "category": "PRESERVES",
+   "kcal": 12.0,
+   "protein": 1.0,
+   "carbs": 1.4,
+   "fat": 0.1,
+   "fiber": 1.0,
+   "sugar": 1.2,
+   "salt": 1.6,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 50.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "058fc294-6858-5c0d-93e1-66efaf893a9d",
+   "name": "Ogórek świeży",
+   "category": "VEGETABLES",
+   "kcal": 14.0,
+   "protein": 0.7,
+   "carbs": 2.4,
+   "fat": 0.1,
+   "fiber": 0.5,
+   "sugar": 1.7,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 150.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "381e9143-d565-579d-9048-06c4a9f8d640",
+   "name": "Olej rzepakowy",
+   "category": "FATS",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 100.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "b11bd004-5f5b-5e1f-8ddb-f43bf5303211",
+   "name": "Olej sezamowy",
+   "category": "FATS",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 100.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d365dc68-6c96-56c2-941c-e10eb41f3421",
+   "name": "Oliwa z oliwek",
+   "category": "FATS",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "carbs": 0.2,
+   "fat": 99.6,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "89ba7edb-063d-50db-a315-0133088f37a8",
+   "name": "Oliwki czarne",
+   "category": "PRESERVES",
+   "kcal": 130.0,
+   "protein": 1.0,
+   "carbs": 3.0,
+   "fat": 12.5,
+   "fiber": 3.2,
+   "sugar": 0.0,
+   "salt": 2.5,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 2.9
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "342042b0-6953-5a77-ae73-a70470ddadf4",
+   "name": "Oliwki zielone",
+   "category": "PRESERVES",
+   "kcal": 125.0,
+   "protein": 1.4,
+   "carbs": 4.1,
+   "fat": 12.7,
+   "fiber": 3.3,
+   "sugar": 0.5,
+   "salt": 3.5,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "499fe792-56ce-5779-b1fc-06b970a71d07",
+   "name": "Oregano suszone",
+   "category": "SPICES",
+   "kcal": 265.0,
+   "protein": 9.0,
+   "carbs": 26.4,
+   "fat": 4.3,
+   "fiber": 42.5,
+   "sugar": 4.1,
+   "salt": 0.06,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "080d153c-20e6-5f15-9a1f-4b7c1ae42c53",
+   "name": "Orzechy arachidowe",
+   "category": "NUTS",
+   "kcal": 567.0,
+   "protein": 25.8,
+   "carbs": 9.0,
+   "fat": 49.0,
+   "fiber": 8.5,
+   "sugar": 4.7,
+   "salt": 0.05,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "7b9d9a81-3935-54a6-91bf-afe139dab157",
+   "name": "Orzechy nerkowca",
+   "category": "NUTS",
+   "kcal": 560.0,
+   "protein": 18.0,
+   "carbs": 27.0,
+   "fat": 44.0,
+   "fiber": 3.3,
+   "sugar": 5.9,
+   "salt": 0.03,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "647462ab-b3e6-51ba-9671-2c581a03c95c",
+   "name": "Orzechy włoskie",
+   "category": "NUTS",
+   "kcal": 654.0,
+   "protein": 15.2,
+   "carbs": 7.0,
+   "fat": 62.0,
+   "fiber": 6.7,
+   "sugar": 2.6,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "7bcd1498-7268-52ef-bd44-a74e263bb7fc",
+   "name": "Papryczka chilli",
+   "category": "VEGETABLES",
+   "kcal": 40.0,
+   "protein": 1.9,
+   "carbs": 7.3,
+   "fat": 0.4,
+   "fiber": 1.5,
+   "sugar": 5.3,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "64d0f5b5-5541-5846-8e08-f52534515f45",
+   "name": "Papryka czerwona",
+   "category": "VEGETABLES",
+   "kcal": 32.0,
+   "protein": 1.3,
+   "carbs": 4.6,
+   "fat": 0.5,
+   "fiber": 2.0,
+   "sugar": 4.4,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 170.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "09158af7-5495-5258-89e6-3a2b4ece1503",
+   "name": "Papryka ostra suszona",
+   "category": "SPICES",
+   "kcal": 318.0,
+   "protein": 12.0,
+   "carbs": 29.4,
+   "fat": 17.3,
+   "fiber": 27.2,
+   "sugar": 10.3,
+   "salt": 0.08,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "2c8c7a68-242c-5288-b853-146332d5d88f",
+   "name": "Papryka słodka",
+   "category": "SPICES",
+   "kcal": 282.0,
+   "protein": 14.1,
+   "carbs": 19.1,
+   "fat": 12.9,
+   "fiber": 34.9,
+   "sugar": 10.3,
+   "salt": 0.17,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "965ca642-c2ee-54e1-a6ee-356aed1c3c67",
+   "name": "Papryka wędzona",
+   "category": "SPICES",
+   "kcal": 282.0,
+   "protein": 14.1,
+   "carbs": 19.1,
+   "fat": 12.9,
+   "fiber": 34.9,
+   "sugar": 10.3,
+   "salt": 0.17,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "b78e15b2-bbdd-58dd-b9f5-037d7187bf50",
+   "name": "Parmezan starty",
+   "category": "DAIRY",
+   "kcal": 402.0,
+   "protein": 36.0,
+   "carbs": 2.0,
+   "fat": 28.0,
+   "fiber": 0.0,
+   "sugar": 0.5,
+   "salt": 1.7,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "bca6f37a-ac15-59b8-9ffe-f653f098d0f0",
+   "name": "Passata pomidorowa",
+   "category": "PRESERVES",
+   "kcal": 32.0,
+   "protein": 1.5,
+   "carbs": 5.0,
+   "fat": 0.2,
+   "fiber": 1.5,
+   "sugar": 4.5,
+   "salt": 0.3,
+   "units": [
+    {
+     "name": "szklanka",
+     "grams": 266.7
+    },
+    {
+     "name": "opakowanie",
+     "grams": 500.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "67efa439-048f-5136-8ded-16b27ba5c378",
+   "name": "Pesto zielone",
+   "category": "SAUCES",
+   "kcal": 420.0,
+   "protein": 5.0,
+   "carbs": 6.0,
+   "fat": 42.0,
+   "fiber": 2.0,
+   "sugar": 3.0,
+   "salt": 2.5,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "8b1384e6-0aa8-5824-a0c4-8656b416cd81",
+   "name": "Pieczarki uprawne",
+   "category": "VEGETABLES",
+   "kcal": 21.0,
+   "protein": 2.7,
+   "carbs": 0.6,
+   "fat": 0.4,
+   "fiber": 2.0,
+   "sugar": 0.5,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "179abb2e-2e43-553e-88db-d627f723db12",
+   "name": "Pieprz czarny",
+   "category": "SPICES",
+   "kcal": 251.0,
+   "protein": 10.4,
+   "carbs": 38.7,
+   "fat": 3.3,
+   "fiber": 25.3,
+   "sugar": 0.6,
+   "salt": 0.05,
+   "units": [
+    {
+     "name": "szczypta",
+     "grams": 0.25
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "a8109f94-bbc8-5bdc-a23e-fb178fbe63f7",
+   "name": "Pietruszka korzeń",
+   "category": "VEGETABLES",
+   "kcal": 49.0,
+   "protein": 2.6,
+   "carbs": 5.6,
+   "fat": 0.5,
+   "fiber": 4.9,
+   "sugar": 4.0,
+   "salt": 0.11,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 50.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d328a067-b368-579e-b323-eeedb4b0310a",
+   "name": "Placek pszenny Piadina",
+   "category": "BREAD",
+   "kcal": 310.0,
+   "protein": 8.0,
+   "carbs": 48.0,
+   "fat": 9.0,
+   "fiber": 2.5,
+   "sugar": 1.5,
+   "salt": 1.6,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 120.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "27fd6962-e84c-52bb-b21d-03cc3518b9f0",
+   "name": "Pomidor",
+   "category": "VEGETABLES",
+   "kcal": 19.0,
+   "protein": 0.9,
+   "carbs": 2.9,
+   "fat": 0.2,
+   "fiber": 1.2,
+   "sugar": 2.8,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 160.0
+    },
+    {
+     "name": "plaster",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "b545ad55-ab4d-5c7c-8480-71e62a6ffa36",
+   "name": "Pomidor suszony (bez oleju)",
+   "category": "PRESERVES",
+   "kcal": 258.0,
+   "protein": 14.1,
+   "carbs": 43.5,
+   "fat": 3.0,
+   "fiber": 12.3,
+   "sugar": 37.6,
+   "salt": 0.3,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "3bffc491-11f1-501e-bb00-b95590edd01e",
+   "name": "Pomidorki koktajlowe",
+   "category": "VEGETABLES",
+   "kcal": 20.0,
+   "protein": 1.0,
+   "carbs": 2.9,
+   "fat": 0.2,
+   "fiber": 1.2,
+   "sugar": 2.8,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "8a0e5611-2795-5849-914f-a7f4e65b3bd9",
+   "name": "Pomidory suszone w oleju (odsączone)",
+   "category": "PRESERVES",
+   "kcal": 213.0,
+   "protein": 5.1,
+   "carbs": 17.5,
+   "fat": 14.1,
+   "fiber": 5.8,
+   "sugar": 12.0,
+   "salt": 1.5,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "a065c207-a158-5501-bdb5-a62e46e2767d",
+   "name": "Pomidory z puszki",
+   "category": "PRESERVES",
+   "kcal": 21.0,
+   "protein": 1.2,
+   "carbs": 3.3,
+   "fat": 0.2,
+   "fiber": 1.2,
+   "sugar": 3.2,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 400.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "98866b98-9a22-5253-82bb-ccaab54b33da",
+   "name": "Por",
+   "category": "VEGETABLES",
+   "kcal": 29.0,
+   "protein": 2.2,
+   "carbs": 3.0,
+   "fat": 0.3,
+   "fiber": 2.7,
+   "sugar": 3.0,
+   "salt": 0.04,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 140.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "1964bf4c-9f14-57ec-9823-ce4457d513f6",
+   "name": "Proszek do pieczenia",
+   "category": "OTHER",
+   "kcal": 100.0,
+   "protein": 0.0,
+   "carbs": 25.0,
+   "fat": 0.0,
+   "fiber": 0.2,
+   "sugar": 0.0,
+   "salt": 27.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 4.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ea0e95d4-490a-5ae5-82a1-d1265fc496e5",
+   "name": "Przyprawa gyros",
+   "category": "SPICES",
+   "kcal": 250.0,
+   "protein": 10.0,
+   "carbs": 35.0,
+   "fat": 6.0,
+   "fiber": 18.0,
+   "sugar": 6.0,
+   "salt": 18.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "4e163e96-65c2-5fff-8445-378830fe5cc9",
+   "name": "Pstrąg wędzony na zimno",
+   "category": "FISH",
+   "kcal": 160.0,
+   "protein": 22.0,
+   "carbs": 0.0,
+   "fat": 8.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 2.5,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "406dea49-0b69-50b2-94e8-19c9f49acfec",
+   "name": "Pudding proteinowy smak karmelowy Valio",
+   "category": "DAIRY",
+   "kcal": 78.0,
+   "protein": 10.5,
+   "carbs": 6.0,
+   "fat": 1.5,
+   "fiber": 0.3,
+   "sugar": 3.9,
+   "salt": 0.2,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 190.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "493e5ef4-8fee-55c9-8cad-6704cee0f0c3",
+   "name": "Płatki Nesquik",
+   "category": "GRAINS",
+   "kcal": 380.0,
+   "protein": 8.5,
+   "carbs": 75.0,
+   "fat": 3.5,
+   "fiber": 8.0,
+   "sugar": 22.4,
+   "salt": 0.25,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "6a02d9ff-ff8b-58de-bf6c-dff5a67cee1c",
+   "name": "Płatki chilli",
+   "category": "SPICES",
+   "kcal": 318.0,
+   "protein": 12.0,
+   "carbs": 29.4,
+   "fat": 17.3,
+   "fiber": 27.2,
+   "sugar": 10.3,
+   "salt": 0.08,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "73c576f6-0edb-5497-b36b-79647beb0bd1",
+   "name": "Płatki migdałów",
+   "category": "NUTS",
+   "kcal": 604.0,
+   "protein": 20.0,
+   "carbs": 7.6,
+   "fat": 52.0,
+   "fiber": 12.9,
+   "sugar": 4.4,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "d959be6e-e882-5b0b-9f97-f5518ac9a333",
+   "name": "Płatki owsiane górskie",
+   "category": "GRAINS",
+   "kcal": 370.0,
+   "protein": 13.0,
+   "carbs": 59.0,
+   "fat": 7.0,
+   "fiber": 10.0,
+   "sugar": 1.0,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "47a7c1e5-6270-5538-823e-110ed59da465",
+   "name": "Płatki ryżowe",
+   "category": "GRAINS",
+   "kcal": 355.0,
+   "protein": 7.0,
+   "carbs": 79.0,
+   "fat": 0.9,
+   "fiber": 2.0,
+   "sugar": 0.5,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "8d344aac-de9e-5649-965f-7a5b734261ec",
+   "name": "Rodzynki suszone",
+   "category": "FRUITS",
+   "kcal": 299.0,
+   "protein": 3.1,
+   "carbs": 72.0,
+   "fat": 0.5,
+   "fiber": 4.5,
+   "sugar": 65.0,
+   "salt": 0.03,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "e0b1a987-3e29-5d7b-87b4-c81fc8472c30",
+   "name": "Roszponka",
+   "category": "VEGETABLES",
+   "kcal": 21.0,
+   "protein": 2.0,
+   "carbs": 2.0,
+   "fat": 0.4,
+   "fiber": 1.8,
+   "sugar": 0.7,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "8a62d792-7846-57c2-b47b-7eedb834c424",
+   "name": "Rozmaryn suszony",
+   "category": "SPICES",
+   "kcal": 331.0,
+   "protein": 4.9,
+   "carbs": 21.5,
+   "fat": 15.2,
+   "fiber": 42.6,
+   "sugar": 2.0,
+   "salt": 0.13,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "0affdf2b-bed9-57f1-bc33-32862cd5995b",
+   "name": "Rukola",
+   "category": "VEGETABLES",
+   "kcal": 25.0,
+   "protein": 2.6,
+   "carbs": 2.1,
+   "fat": 0.7,
+   "fiber": 1.6,
+   "sugar": 2.0,
+   "salt": 0.07,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "ad70d46c-382d-5b8f-b7f3-c40fbeed74e3",
+   "name": "Ryż arborio",
+   "category": "GRAINS",
+   "kcal": 350.0,
+   "protein": 7.0,
+   "carbs": 78.0,
+   "fat": 0.7,
+   "fiber": 1.4,
+   "sugar": 0.2,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "fd260a80-3152-5964-be68-cbb7123dea3d",
+   "name": "Ryż basmati",
+   "category": "GRAINS",
+   "kcal": 350.0,
+   "protein": 8.5,
+   "carbs": 77.0,
+   "fat": 0.9,
+   "fiber": 1.4,
+   "sugar": 0.2,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "6d0e278f-0782-52e0-8d82-ec48d9766249",
+   "name": "Ryż jaśminowy",
+   "category": "GRAINS",
+   "kcal": 350.0,
+   "protein": 7.0,
+   "carbs": 79.0,
+   "fat": 0.7,
+   "fiber": 1.2,
+   "sugar": 0.2,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "4d2ef833-84e2-53ee-96a7-ac194724f773",
+   "name": "Rzodkiewka",
+   "category": "VEGETABLES",
+   "kcal": 16.0,
+   "protein": 1.0,
+   "carbs": 1.9,
+   "fat": 0.2,
+   "fiber": 1.6,
+   "sugar": 1.9,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "409551bd-16a4-5401-9bc3-1273b4d16f5a",
+   "name": "Sałata",
+   "category": "VEGETABLES",
+   "kcal": 15.0,
+   "protein": 1.4,
+   "carbs": 1.5,
+   "fat": 0.2,
+   "fiber": 1.3,
+   "sugar": 0.8,
+   "salt": 0.07,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9a884450-a934-58f4-8ca6-8e8671f3747f",
+   "name": "Seler naciowy",
+   "category": "VEGETABLES",
+   "kcal": 15.0,
+   "protein": 1.0,
+   "carbs": 1.8,
+   "fat": 0.2,
+   "fiber": 1.6,
+   "sugar": 1.3,
+   "salt": 0.2,
+   "units": [
+    {
+     "name": "łodyga",
+     "grams": 45.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "418dfb24-94ff-5b98-a5ad-c1fb6da3ef4b",
+   "name": "Ser Grana Padano starty",
+   "category": "DAIRY",
+   "kcal": 398.0,
+   "protein": 33.0,
+   "carbs": 0.0,
+   "fat": 29.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 1.5,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "409a4a57-1152-558d-a6ee-6049f969a588",
+   "name": "Ser camembert",
+   "category": "DAIRY",
+   "kcal": 290.0,
+   "protein": 21.0,
+   "carbs": 0.2,
+   "fat": 23.0,
+   "fiber": 0.0,
+   "sugar": 0.2,
+   "salt": 1.5,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 30.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "48b472ea-7e84-519e-b345-e367be55a71b",
+   "name": "Ser cheddar",
+   "category": "DAIRY",
+   "kcal": 403.0,
+   "protein": 25.0,
+   "carbs": 0.5,
+   "fat": 33.0,
+   "fiber": 0.0,
+   "sugar": 0.3,
+   "salt": 1.8,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "6b8b8823-7c9d-5a09-9933-888dec5ed252",
+   "name": "Ser gouda",
+   "category": "DAIRY",
+   "kcal": 350.0,
+   "protein": 25.0,
+   "carbs": 0.1,
+   "fat": 27.5,
+   "fiber": 0.0,
+   "sugar": 0.1,
+   "salt": 1.8,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "05811300-26d9-5a99-b6a0-2b60794e25a7",
+   "name": "Ser mozzarella kulka light",
+   "category": "DAIRY",
+   "kcal": 165.0,
+   "protein": 20.0,
+   "carbs": 1.0,
+   "fat": 9.0,
+   "fiber": 0.0,
+   "sugar": 1.0,
+   "salt": 0.5,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 120.0
+    },
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "79e88a75-4d01-5675-8f2d-eeebfb73ed4f",
+   "name": "Ser mozzarella żółta",
+   "category": "DAIRY",
+   "kcal": 290.0,
+   "protein": 24.0,
+   "carbs": 1.0,
+   "fat": 21.0,
+   "fiber": 0.0,
+   "sugar": 0.8,
+   "salt": 1.2,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "a279f5f6-8613-519a-b786-25abaef515f6",
+   "name": "Ser twarogowy chudy",
+   "category": "DAIRY",
+   "kcal": 99.0,
+   "protein": 19.8,
+   "carbs": 3.5,
+   "fat": 0.5,
+   "fiber": 0.0,
+   "sugar": 3.5,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 30.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "5cf41285-922c-5900-ac37-4ec0f67c5771",
+   "name": "Ser twarogowy półtłusty",
+   "category": "DAIRY",
+   "kcal": 133.0,
+   "protein": 18.7,
+   "carbs": 3.7,
+   "fat": 4.7,
+   "fiber": 0.0,
+   "sugar": 3.5,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 30.0
+    },
+    {
+     "name": "opakowanie",
+     "grams": 240.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "823c63f8-e351-56d6-90b4-040e059c9ce0",
+   "name": "Ser żółty active protein plus Ryki",
+   "category": "DAIRY",
+   "kcal": 235.0,
+   "protein": 31.0,
+   "carbs": 0.1,
+   "fat": 12.2,
+   "fiber": 0.0,
+   "sugar": 0.1,
+   "salt": 1.5,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 20.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "5acb188b-c709-53fc-a5fb-dfdd097061d6",
+   "name": "Serek waniliowy High Protein Pilos",
+   "category": "DAIRY",
+   "kcal": 75.0,
+   "protein": 10.0,
+   "carbs": 7.5,
+   "fat": 0.5,
+   "fiber": 0.0,
+   "sugar": 4.5,
+   "salt": 0.15,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 200.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "358a29ff-e24a-55f9-b0a7-b714f69db17e",
+   "name": "Serek wiejski naturalny",
+   "category": "DAIRY",
+   "kcal": 97.0,
+   "protein": 11.0,
+   "carbs": 2.0,
+   "fat": 5.0,
+   "fiber": 0.0,
+   "sugar": 2.0,
+   "salt": 0.7,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 200.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d0434c3e-60f0-54ca-a787-ec61f2638f33",
+   "name": "Serek wiejski wysokobiałkowy Piątnica",
+   "category": "DAIRY",
+   "kcal": 86.0,
+   "protein": 14.0,
+   "carbs": 2.5,
+   "fat": 2.2,
+   "fiber": 0.0,
+   "sugar": 2.5,
+   "salt": 0.7,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 200.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "dca1e80d-a7b4-5c25-8a3b-10f6f6846b65",
+   "name": "Serek śmietankowy",
+   "category": "DAIRY",
+   "kcal": 240.0,
+   "protein": 6.0,
+   "carbs": 3.5,
+   "fat": 22.5,
+   "fiber": 0.2,
+   "sugar": 3.5,
+   "salt": 0.75,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 25.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "efd35add-c1b9-57da-88c9-de5153b26ab7",
+   "name": "Sezam nasiona",
+   "category": "NUTS",
+   "kcal": 573.0,
+   "protein": 17.7,
+   "carbs": 11.7,
+   "fat": 49.7,
+   "fiber": 11.8,
+   "sugar": 0.3,
+   "salt": 0.03,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d7eac5fe-892b-557b-8f9a-dc99a40a3adf",
+   "name": "Siemię lniane",
+   "category": "NUTS",
+   "kcal": 530.0,
+   "protein": 18.3,
+   "carbs": 2.0,
+   "fat": 42.2,
+   "fiber": 27.3,
+   "sugar": 1.6,
+   "salt": 0.08,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "35c1b2fa-d780-51e8-996c-5ffbf695032e",
+   "name": "Sok z cytryny",
+   "category": "DRINKS",
+   "kcal": 22.0,
+   "protein": 0.4,
+   "carbs": 6.6,
+   "fat": 0.2,
+   "fiber": 0.3,
+   "sugar": 2.5,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 6.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "08ba1153-fd61-5f16-aa94-bc419357b0cc",
+   "name": "Sok z limonki",
+   "category": "DRINKS",
+   "kcal": 25.0,
+   "protein": 0.4,
+   "carbs": 8.0,
+   "fat": 0.1,
+   "fiber": 0.4,
+   "sugar": 1.7,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 6.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "0b07fe4e-9fc8-5a35-8a76-d969c40a4937",
+   "name": "Sos barbecue",
+   "category": "SAUCES",
+   "kcal": 150.0,
+   "protein": 1.0,
+   "carbs": 35.0,
+   "fat": 0.5,
+   "fiber": 1.0,
+   "sugar": 31.0,
+   "salt": 2.0,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "077b3625-2adc-52d0-9f22-30652c03be24",
+   "name": "Sos ostrygowy",
+   "category": "SAUCES",
+   "kcal": 100.0,
+   "protein": 3.0,
+   "carbs": 22.0,
+   "fat": 0.1,
+   "fiber": 0.2,
+   "sugar": 16.0,
+   "salt": 9.0,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "a0ef5360-a991-560a-96a9-9a06c65ef0e7",
+   "name": "Sos rybny",
+   "category": "SAUCES",
+   "kcal": 60.0,
+   "protein": 9.0,
+   "carbs": 5.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 4.5,
+   "salt": 24.0,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "45e02478-dcb4-5d5e-8d91-eaaf9dbb7f21",
+   "name": "Sos sojowy",
+   "category": "SAUCES",
+   "kcal": 60.0,
+   "protein": 8.0,
+   "carbs": 6.0,
+   "fat": 0.1,
+   "fiber": 0.5,
+   "sugar": 1.5,
+   "salt": 15.0,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d35f4f8a-5e1c-575b-b15b-a7fd4c74ae3e",
+   "name": "Sos sriracha",
+   "category": "SAUCES",
+   "kcal": 110.0,
+   "protein": 1.5,
+   "carbs": 22.0,
+   "fat": 1.0,
+   "fiber": 2.0,
+   "sugar": 17.0,
+   "salt": 6.5,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "4c2724ac-2287-5dac-9432-c676dc76bff6",
+   "name": "Sos słodki chilli",
+   "category": "SAUCES",
+   "kcal": 190.0,
+   "protein": 0.5,
+   "carbs": 45.0,
+   "fat": 0.3,
+   "fiber": 0.8,
+   "sugar": 42.0,
+   "salt": 2.3,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 15.6
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "80e51aa8-4e9c-59f8-83b2-6f9d7e0faab4",
+   "name": "Syrop klonowy",
+   "category": "SWEETS",
+   "kcal": 260.0,
+   "protein": 0.0,
+   "carbs": 67.0,
+   "fat": 0.1,
+   "fiber": 0.0,
+   "sugar": 60.0,
+   "salt": 0.03,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "7cc666a9-48a6-58e6-8e26-818a3946c2bc",
+   "name": "Szczypiorek siekany",
+   "category": "SPICES",
+   "kcal": 30.0,
+   "protein": 3.3,
+   "carbs": 1.9,
+   "fat": 0.7,
+   "fiber": 2.5,
+   "sugar": 1.9,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 5.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "627164a2-90fa-5688-a73f-30ff6810fa1d",
+   "name": "Szpinak",
+   "category": "VEGETABLES",
+   "kcal": 23.0,
+   "protein": 2.9,
+   "carbs": 1.4,
+   "fat": 0.4,
+   "fiber": 2.2,
+   "sugar": 0.4,
+   "salt": 0.2,
+   "units": [
+    {
+     "name": "garść",
+     "grams": 25.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "462446e1-7a5c-5402-a07c-a0f774a76775",
+   "name": "Szynka parmeńska",
+   "category": "MEAT",
+   "kcal": 240.0,
+   "protein": 27.0,
+   "carbs": 0.3,
+   "fat": 14.5,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 5.0,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "e70b0f04-d79b-56aa-b561-2452c185e596",
+   "name": "Szynka z indyka",
+   "category": "MEAT",
+   "kcal": 95.0,
+   "protein": 18.0,
+   "carbs": 1.5,
+   "fat": 2.0,
+   "fiber": 0.2,
+   "sugar": 1.0,
+   "salt": 2.0,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "afc91c0c-804d-5ea8-ac42-fdcc5981b043",
+   "name": "Szynka z kurczaka",
+   "category": "MEAT",
+   "kcal": 100.0,
+   "protein": 18.0,
+   "carbs": 1.5,
+   "fat": 2.5,
+   "fiber": 0.2,
+   "sugar": 1.0,
+   "salt": 2.0,
+   "units": [
+    {
+     "name": "plaster",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "921a68ef-55e2-5114-83ec-0661b5b5673b",
+   "name": "Sól",
+   "category": "SPICES",
+   "kcal": 0.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 100.0,
+   "units": [
+    {
+     "name": "szczypta",
+     "grams": 0.25
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ef69cb70-5e96-5650-a436-e489554af17c",
+   "name": "Tortilla bezglutenowa",
+   "category": "BREAD",
+   "kcal": 280.0,
+   "protein": 4.0,
+   "carbs": 48.0,
+   "fat": 6.0,
+   "fiber": 6.0,
+   "sugar": 3.0,
+   "salt": 1.3,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 80.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "31122e73-6603-5631-bd1b-454f85585f31",
+   "name": "Tortilla high protein Biedronka/Lidl",
+   "category": "BREAD",
+   "kcal": 270.0,
+   "protein": 20.0,
+   "carbs": 26.0,
+   "fat": 7.0,
+   "fiber": 12.0,
+   "sugar": 2.0,
+   "salt": 1.3,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 40.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "864d2c4e-dfdb-5815-8a36-127ef2654cc3",
+   "name": "Tortilla pełnoziarnista",
+   "category": "BREAD",
+   "kcal": 300.0,
+   "protein": 8.5,
+   "carbs": 46.0,
+   "fat": 7.0,
+   "fiber": 6.5,
+   "sugar": 2.0,
+   "salt": 1.3,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 60.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "2e3fbaf7-eb10-5ccc-a3a2-9e9c3a5a66d4",
+   "name": "Tortilla pszenna",
+   "category": "BREAD",
+   "kcal": 305.0,
+   "protein": 8.0,
+   "carbs": 50.0,
+   "fat": 7.5,
+   "fiber": 3.0,
+   "sugar": 2.0,
+   "salt": 1.4,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 60.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "723874ab-7281-5ec5-94be-7f3e970c394e",
+   "name": "Truskawki, świeże lub mrożone",
+   "category": "FRUITS",
+   "kcal": 33.0,
+   "protein": 0.7,
+   "carbs": 5.8,
+   "fat": 0.4,
+   "fiber": 1.8,
+   "sugar": 5.0,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "2367ff9d-3b29-52f1-bf75-7e008e29e0f1",
+   "name": "Tuńczyk w sosie własnym",
+   "category": "FISH",
+   "kcal": 105.0,
+   "protein": 24.0,
+   "carbs": 0.0,
+   "fat": 0.8,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 1.0,
+   "units": [
+    {
+     "name": "opakowanie",
+     "grams": 120.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "1ce4a7e4-8356-588d-9d92-d992cc89981f",
+   "name": "Tymianek suszony",
+   "category": "SPICES",
+   "kcal": 276.0,
+   "protein": 9.1,
+   "carbs": 26.9,
+   "fat": 7.4,
+   "fiber": 37.0,
+   "sugar": 1.7,
+   "salt": 0.14,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "540d3b33-21e4-5880-85c5-69886433f283",
+   "name": "Udo kurczaka (bez skóry i kości)",
+   "category": "MEAT",
+   "kcal": 125.0,
+   "protein": 19.0,
+   "carbs": 0.0,
+   "fat": 5.5,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.22,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9bfa45fa-e7c3-52e2-b083-b7da2b533d40",
+   "name": "Wafle ryżowe",
+   "category": "BREAD",
+   "kcal": 385.0,
+   "protein": 8.0,
+   "carbs": 80.0,
+   "fat": 3.0,
+   "fiber": 3.0,
+   "sugar": 0.5,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 10.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "39126a38-0e07-5cb1-8ab3-20703c54b3c0",
+   "name": "Wanilia ekstrakt",
+   "category": "SPICES",
+   "kcal": 288.0,
+   "protein": 0.1,
+   "carbs": 12.7,
+   "fat": 0.1,
+   "fiber": 0.0,
+   "sugar": 12.7,
+   "salt": 0.02,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "f81ad727-2def-5775-b7a8-faaa4212bda3",
+   "name": "Warzywa chińskie mrożone Hortex",
+   "category": "FROZEN",
+   "kcal": 32.0,
+   "protein": 1.8,
+   "carbs": 4.5,
+   "fat": 0.3,
+   "fiber": 2.2,
+   "sugar": 2.5,
+   "salt": 0.05,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "852a7ad0-4259-5206-b4af-0f80a44e3436",
+   "name": "Wiórki kokosowe",
+   "category": "NUTS",
+   "kcal": 650.0,
+   "protein": 6.5,
+   "carbs": 7.0,
+   "fat": 63.0,
+   "fiber": 16.0,
+   "sugar": 7.0,
+   "salt": 0.09,
+   "units": [
+    {
+     "name": "łyżka",
+     "grams": 5.7
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ee77e6f5-122a-5b3e-a52d-058a032b7658",
+   "name": "Woda",
+   "category": "DRINKS",
+   "kcal": 0.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "szklanka",
+     "grams": 250.0
+    },
+    {
+     "name": "łyżka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": true
+  },
+  {
+   "id": "94e786c5-e3ce-52b4-9175-879d2cce7365",
+   "name": "Wołowina rostbef",
+   "category": "MEAT",
+   "kcal": 150.0,
+   "protein": 21.5,
+   "carbs": 0.0,
+   "fat": 7.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.14,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "697a8579-9648-51a2-a892-2b89edfeab0e",
+   "name": "Wołowina, polędwica",
+   "category": "MEAT",
+   "kcal": 125.0,
+   "protein": 21.5,
+   "carbs": 0.0,
+   "fat": 4.2,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.14,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "7ca4eee1-9eee-5e83-ac4e-d824a0f521ff",
+   "name": "Ziele angielskie",
+   "category": "SPICES",
+   "kcal": 263.0,
+   "protein": 6.1,
+   "carbs": 50.5,
+   "fat": 8.7,
+   "fiber": 21.6,
+   "sugar": 2.0,
+   "salt": 0.19,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 1.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "83f30b13-c122-557f-88b1-30c7f5dd5397",
+   "name": "Ziemniaki",
+   "category": "VEGETABLES",
+   "kcal": 77.0,
+   "protein": 1.9,
+   "carbs": 16.0,
+   "fat": 0.1,
+   "fiber": 1.8,
+   "sugar": 0.8,
+   "salt": 0.01,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 70.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "6db3e84e-88dd-511e-9983-b74a7a160228",
+   "name": "Zioła prowansalskie",
+   "category": "SPICES",
+   "kcal": 270.0,
+   "protein": 9.0,
+   "carbs": 26.0,
+   "fat": 5.5,
+   "fiber": 38.0,
+   "sugar": 3.0,
+   "salt": 0.1,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 3.0
+    },
+    {
+     "name": "szczypta",
+     "grams": 0.5
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ab3f9cce-fd3a-56a1-bcd0-57b5172da7a3",
+   "name": "Śliwki, świeże lub mrożone",
+   "category": "FRUITS",
+   "kcal": 49.0,
+   "protein": 0.6,
+   "carbs": 10.1,
+   "fat": 0.3,
+   "fiber": 1.6,
+   "sugar": 9.9,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 28.6
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "5b732826-24ba-5c15-80db-61e347fec366",
+   "name": "Żurawina do mięs (sos żurawinowy)",
+   "category": "SAUCES",
+   "kcal": 170.0,
+   "protein": 0.2,
+   "carbs": 42.0,
+   "fat": 0.1,
+   "fiber": 2.0,
+   "sugar": 38.0,
+   "salt": 0.05,
+   "units": [
+    {
+     "name": "łyżeczka",
+     "grams": 15.0
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "ad3020c6-3877-510f-a67c-c602c1314ebc",
+   "name": "Kalafior",
+   "category": "VEGETABLES",
+   "kcal": 25.0,
+   "protein": 2.0,
+   "carbs": 2.6,
+   "fat": 0.3,
+   "fiber": 2.4,
+   "sugar": 1.9,
+   "salt": 0.07,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "32342e5f-fa98-5f17-979a-9af7b058214b",
+   "name": "Szparagi",
+   "category": "VEGETABLES",
+   "kcal": 20.0,
+   "protein": 2.2,
+   "carbs": 1.8,
+   "fat": 0.1,
+   "fiber": 2.1,
+   "sugar": 1.8,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "f0a8ea31-96e6-5995-8fb1-4af4b70536d4",
+   "name": "Bakłażan",
+   "category": "VEGETABLES",
+   "kcal": 25.0,
+   "protein": 1.0,
+   "carbs": 2.9,
+   "fat": 0.2,
+   "fiber": 2.8,
+   "sugar": 2.4,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "14b81065-01c9-5b0a-bed3-b27230051a1a",
+   "name": "Jarmuż",
+   "category": "VEGETABLES",
+   "kcal": 36.0,
+   "protein": 3.3,
+   "carbs": 2.3,
+   "fat": 0.7,
+   "fiber": 3.8,
+   "sugar": 1.2,
+   "salt": 0.12,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "e8279548-7d7f-5a7f-916c-e7b7c8357bbc",
+   "name": "Sałata lodowa",
+   "category": "VEGETABLES",
+   "kcal": 14.0,
+   "protein": 0.9,
+   "carbs": 1.8,
+   "fat": 0.1,
+   "fiber": 1.2,
+   "sugar": 1.8,
+   "salt": 0.03,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "cb54940d-b6da-577b-9dd3-28f62436afee",
+   "name": "Sałata rzymska",
+   "category": "VEGETABLES",
+   "kcal": 17.0,
+   "protein": 1.2,
+   "carbs": 1.2,
+   "fat": 0.3,
+   "fiber": 2.1,
+   "sugar": 1.2,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "27b71d47-567d-5812-8aa4-5fd4a08057eb",
+   "name": "Mąka jaglana",
+   "category": "GRAINS",
+   "kcal": 370.0,
+   "protein": 11.0,
+   "carbs": 72.0,
+   "fat": 4.2,
+   "fiber": 4.0,
+   "sugar": 1.0,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "0bc52b22-6b33-533b-8092-4a93e41269bc",
+   "name": "Mąka gryczana",
+   "category": "GRAINS",
+   "kcal": 335.0,
+   "protein": 12.6,
+   "carbs": 60.6,
+   "fat": 3.1,
+   "fiber": 6.0,
+   "sugar": 1.5,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "484cfe7d-8651-5886-81af-09759df46fea",
+   "name": "Mąka żytnia typ 2000",
+   "category": "GRAINS",
+   "kcal": 310.0,
+   "protein": 9.0,
+   "carbs": 58.0,
+   "fat": 2.0,
+   "fiber": 13.0,
+   "sugar": 1.5,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "f282de93-3120-58f0-8d1e-43dfc2733355",
+   "name": "Mąka ryżowa",
+   "category": "GRAINS",
+   "kcal": 355.0,
+   "protein": 6.0,
+   "carbs": 78.0,
+   "fat": 1.4,
+   "fiber": 2.0,
+   "sugar": 0.2,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "57387c3d-5efa-5a1a-97d7-3f89712a1837",
+   "name": "Mąka z tapioki",
+   "category": "GRAINS",
+   "kcal": 358.0,
+   "protein": 0.2,
+   "carbs": 88.0,
+   "fat": 0.0,
+   "fiber": 0.9,
+   "sugar": 0.0,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "2df9bf3d-3c28-5061-87bd-96d68b96c8cc",
+   "name": "Mąka amarantusowa",
+   "category": "GRAINS",
+   "kcal": 371.0,
+   "protein": 14.0,
+   "carbs": 58.0,
+   "fat": 7.0,
+   "fiber": 7.0,
+   "sugar": 1.7,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "2a84a89b-8cfe-5c1d-beb6-83dbc17d6d37",
+   "name": "Mąka orkiszowa",
+   "category": "GRAINS",
+   "kcal": 338.0,
+   "protein": 14.6,
+   "carbs": 59.5,
+   "fat": 2.4,
+   "fiber": 8.0,
+   "sugar": 1.5,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "02bcbd25-a778-5f7c-aa9d-17fb57dd8ce1",
+   "name": "Mąka owsiana",
+   "category": "GRAINS",
+   "kcal": 375.0,
+   "protein": 13.0,
+   "carbs": 60.0,
+   "fat": 7.0,
+   "fiber": 9.0,
+   "sugar": 1.0,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "34d511fa-fa7c-5d07-8aca-b861c4df88df",
+   "name": "Płatki jaglane",
+   "category": "GRAINS",
+   "kcal": 354.0,
+   "protein": 10.5,
+   "carbs": 69.0,
+   "fat": 2.9,
+   "fiber": 3.2,
+   "sugar": 0.8,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "a6798b20-7b5c-59c5-8d2d-404e611fef8c",
+   "name": "Płatki gryczane",
+   "category": "GRAINS",
+   "kcal": 345.0,
+   "protein": 12.0,
+   "carbs": 67.0,
+   "fat": 2.5,
+   "fiber": 5.0,
+   "sugar": 1.0,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "63ba93a6-604f-5e6f-a657-3e39d9695961",
+   "name": "Płatki orkiszowe",
+   "category": "GRAINS",
+   "kcal": 343.0,
+   "protein": 13.0,
+   "carbs": 62.0,
+   "fat": 2.5,
+   "fiber": 8.5,
+   "sugar": 1.5,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "78bfa3d7-d951-5669-b9ba-bd7b977182e8",
+   "name": "Ryż biały",
+   "category": "GRAINS",
+   "kcal": 349.0,
+   "protein": 6.7,
+   "carbs": 78.0,
+   "fat": 0.7,
+   "fiber": 1.3,
+   "sugar": 0.2,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "70f07b54-3e2b-5967-980e-ddd4e9bc8631",
+   "name": "Ryż brązowy",
+   "category": "GRAINS",
+   "kcal": 352.0,
+   "protein": 7.1,
+   "carbs": 73.0,
+   "fat": 1.9,
+   "fiber": 3.5,
+   "sugar": 0.7,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "b4b24886-b6c0-5d26-b057-1873222a0d64",
+   "name": "Ryż dziki",
+   "category": "GRAINS",
+   "kcal": 357.0,
+   "protein": 14.7,
+   "carbs": 68.7,
+   "fat": 1.1,
+   "fiber": 6.2,
+   "sugar": 2.5,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "ef34a6c4-6b31-5809-a3d1-9b613f0e08a3",
+   "name": "Komosa ryżowa",
+   "category": "GRAINS",
+   "kcal": 368.0,
+   "protein": 14.1,
+   "carbs": 57.2,
+   "fat": 6.1,
+   "fiber": 7.0,
+   "sugar": 2.5,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "99868d6c-5d6f-5e2b-ba5b-f091fdc729b1",
+   "name": "Kasza gryczana",
+   "category": "GRAINS",
+   "kcal": 346.0,
+   "protein": 12.6,
+   "carbs": 63.5,
+   "fat": 3.1,
+   "fiber": 5.9,
+   "sugar": 1.5,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "5f419d3c-c42d-5bc9-b44f-b2db06857c4c",
+   "name": "Kasza jaglana",
+   "category": "GRAINS",
+   "kcal": 354.0,
+   "protein": 10.5,
+   "carbs": 69.0,
+   "fat": 2.9,
+   "fiber": 3.2,
+   "sugar": 0.8,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "dacba3a7-7591-5773-ac3a-8ab056373319",
+   "name": "Kasza bulgur",
+   "category": "GRAINS",
+   "kcal": 342.0,
+   "protein": 12.3,
+   "carbs": 63.4,
+   "fat": 1.3,
+   "fiber": 12.5,
+   "sugar": 0.4,
+   "salt": 0.04,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "1166082e-3f84-5a3b-845a-be1c67173c17",
+   "name": "Kasza owsiana",
+   "category": "GRAINS",
+   "kcal": 370.0,
+   "protein": 13.0,
+   "carbs": 59.0,
+   "fat": 7.0,
+   "fiber": 10.0,
+   "sugar": 1.0,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "2e076973-3420-536a-9f24-0c06bc81282a",
+   "name": "Kasza jęczmienna",
+   "category": "GRAINS",
+   "kcal": 340.0,
+   "protein": 8.4,
+   "carbs": 70.0,
+   "fat": 2.0,
+   "fiber": 6.2,
+   "sugar": 0.8,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "3a3c1b65-753d-505a-bc83-a9bb0b4aa77a",
+   "name": "Amarantus",
+   "category": "GRAINS",
+   "kcal": 371.0,
+   "protein": 13.6,
+   "carbs": 58.6,
+   "fat": 7.0,
+   "fiber": 6.7,
+   "sugar": 1.7,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "0936b8b0-b5f3-5134-a3b0-61b64a2b4e47",
+   "name": "Makaron gryczany",
+   "category": "GRAINS",
+   "kcal": 340.0,
+   "protein": 13.0,
+   "carbs": 67.0,
+   "fat": 2.0,
+   "fiber": 4.0,
+   "sugar": 1.5,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "b0f08b12-88b6-59d5-a120-ad44a31119b1",
+   "name": "Makaron jaglany",
+   "category": "GRAINS",
+   "kcal": 355.0,
+   "protein": 9.0,
+   "carbs": 74.0,
+   "fat": 2.0,
+   "fiber": 3.0,
+   "sugar": 1.0,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "2cc097cc-d3e3-53f5-be81-b7fe22c9156e",
+   "name": "Makaron żytni",
+   "category": "GRAINS",
+   "kcal": 335.0,
+   "protein": 9.5,
+   "carbs": 64.0,
+   "fat": 2.0,
+   "fiber": 11.0,
+   "sugar": 2.0,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "6553ae7f-3510-5068-b94b-31809396ef16",
+   "name": "Makaron ryżowy",
+   "category": "GRAINS",
+   "kcal": 360.0,
+   "protein": 6.5,
+   "carbs": 81.0,
+   "fat": 0.6,
+   "fiber": 1.6,
+   "sugar": 0.1,
+   "salt": 0.1,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "ca39afbc-7fd0-5f70-9d49-0211204cf581",
+   "name": "Makaron orkiszowy",
+   "category": "GRAINS",
+   "kcal": 350.0,
+   "protein": 14.0,
+   "carbs": 65.0,
+   "fat": 2.5,
+   "fiber": 6.0,
+   "sugar": 3.0,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "31a623f9-af1f-5cd9-bfc1-b0bd1234381e",
+   "name": "Makaron bezglutenowy",
+   "category": "GRAINS",
+   "kcal": 355.0,
+   "protein": 6.5,
+   "carbs": 78.0,
+   "fat": 1.5,
+   "fiber": 2.0,
+   "sugar": 0.5,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "75743d97-4e71-5230-bc83-9b9125169e3c",
+   "name": "Topinambur",
+   "category": "VEGETABLES",
+   "kcal": 73.0,
+   "protein": 2.0,
+   "carbs": 15.8,
+   "fat": 0.0,
+   "fiber": 1.6,
+   "sugar": 9.6,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "bcf1fb39-db1e-546f-bba4-8597cfd58ed6",
+   "name": "Chleb żytni na zakwasie",
+   "category": "BREAD",
+   "kcal": 225.0,
+   "protein": 6.0,
+   "carbs": 44.0,
+   "fat": 1.5,
+   "fiber": 6.5,
+   "sugar": 2.5,
+   "salt": 1.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "7b3b54c8-5984-59c9-b4d5-45e18d31223d",
+   "name": "Chleb orkiszowy",
+   "category": "BREAD",
+   "kcal": 245.0,
+   "protein": 9.0,
+   "carbs": 43.0,
+   "fat": 2.5,
+   "fiber": 5.5,
+   "sugar": 2.0,
+   "salt": 1.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "b33a7b0e-477b-5910-9941-b8fc4573b7af",
+   "name": "Chleb pełnoziarnisty",
+   "category": "BREAD",
+   "kcal": 240.0,
+   "protein": 9.5,
+   "carbs": 40.0,
+   "fat": 3.0,
+   "fiber": 7.5,
+   "sugar": 3.0,
+   "salt": 1.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "90fbdf1d-605d-5118-96c0-513fb2d8db21",
+   "name": "Chleb bezglutenowy",
+   "category": "BREAD",
+   "kcal": 240.0,
+   "protein": 4.0,
+   "carbs": 42.0,
+   "fat": 5.0,
+   "fiber": 6.5,
+   "sugar": 3.0,
+   "salt": 1.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "3888a2f5-a809-599b-83d4-d6735b88a584",
+   "name": "Bułka owsiana",
+   "category": "BREAD",
+   "kcal": 270.0,
+   "protein": 10.0,
+   "carbs": 45.0,
+   "fat": 4.5,
+   "fiber": 6.0,
+   "sugar": 3.0,
+   "salt": 1.1,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 70
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "d8d5bc2b-6744-5f21-885e-501c24d262a0",
+   "name": "Bułka pełnoziarnista",
+   "category": "BREAD",
+   "kcal": 250.0,
+   "protein": 9.5,
+   "carbs": 43.0,
+   "fat": 3.0,
+   "fiber": 7.0,
+   "sugar": 3.0,
+   "salt": 1.1,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 70
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "1857187d-0cf3-56a7-a687-51af57d8c481",
+   "name": "Pasta warzywna",
+   "category": "PRESERVES",
+   "kcal": 180.0,
+   "protein": 4.0,
+   "carbs": 9.0,
+   "fat": 14.0,
+   "fiber": 3.5,
+   "sugar": 3.5,
+   "salt": 1.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "fac2f94a-1212-5c7b-9710-d7b5f7b8a5b7",
+   "name": "Syrop z agawy",
+   "category": "SWEETS",
+   "kcal": 310.0,
+   "protein": 0.1,
+   "carbs": 76.0,
+   "fat": 0.4,
+   "fiber": 0.2,
+   "sugar": 68.0,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "f5de7927-c11b-5fdd-bd54-93ec67bd3a76",
+   "name": "Schab wieprzowy",
+   "category": "MEAT",
+   "kcal": 130.0,
+   "protein": 22.0,
+   "carbs": 0.0,
+   "fat": 4.5,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.13,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "e22560e8-924c-5448-a33c-94637418558d",
+   "name": "Polędwiczka wieprzowa",
+   "category": "MEAT",
+   "kcal": 110.0,
+   "protein": 21.0,
+   "carbs": 0.0,
+   "fat": 2.8,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.13,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "c14ac6cb-d05c-5679-9eb2-277ecd15dea1",
+   "name": "Tofu naturalne",
+   "category": "OTHER",
+   "kcal": 130.0,
+   "protein": 14.0,
+   "carbs": 2.0,
+   "fat": 7.5,
+   "fiber": 1.0,
+   "sugar": 0.5,
+   "salt": 0.03,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "dd3a8923-4dab-54f0-8e53-1908853ee00e",
+   "name": "Krewetki tygrysie",
+   "category": "FISH",
+   "kcal": 85.0,
+   "protein": 19.0,
+   "carbs": 0.5,
+   "fat": 0.8,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.6,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "203ffef9-e403-5b7b-ac6a-f1f66e924fbc",
+   "name": "Dorsz",
+   "category": "FISH",
+   "kcal": 78.0,
+   "protein": 17.7,
+   "carbs": 0.0,
+   "fat": 0.7,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.19,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "110638c7-6db6-5bdd-bbcd-f9c9f96d882e",
+   "name": "Mintaj",
+   "category": "FISH",
+   "kcal": 73.0,
+   "protein": 16.6,
+   "carbs": 0.0,
+   "fat": 0.6,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.25,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "a00e961d-9f26-534a-a8dd-95640ffc31d2",
+   "name": "Pstrąg",
+   "category": "FISH",
+   "kcal": 119.0,
+   "protein": 20.5,
+   "carbs": 0.0,
+   "fat": 3.5,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.13,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "d1be9bc8-4334-5853-8d5d-65f19ecbcaac",
+   "name": "Morszczuk",
+   "category": "FISH",
+   "kcal": 89.0,
+   "protein": 17.2,
+   "carbs": 0.0,
+   "fat": 2.2,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "f6a6d3aa-16a7-509f-89e8-04f6cb648d1d",
+   "name": "Sandacz",
+   "category": "FISH",
+   "kcal": 84.0,
+   "protein": 19.2,
+   "carbs": 0.0,
+   "fat": 0.7,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.13,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "000bf85f-fa76-5731-9ff5-ad4b28612462",
+   "name": "Tuńczyk (świeży)",
+   "category": "FISH",
+   "kcal": 137.0,
+   "protein": 23.7,
+   "carbs": 0.0,
+   "fat": 4.6,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.1,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "abd41480-4e28-54db-9a6e-a8167eed7963",
+   "name": "Halibut",
+   "category": "FISH",
+   "kcal": 186.0,
+   "protein": 14.4,
+   "carbs": 0.0,
+   "fat": 13.8,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.2,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9444f727-0e89-50c6-ad52-692fde0e5761",
+   "name": "Łosoś",
+   "category": "FISH",
+   "kcal": 201.0,
+   "protein": 19.9,
+   "carbs": 0.0,
+   "fat": 13.6,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.15,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "18818d01-193c-554e-af34-4c002fde6867",
+   "name": "Śledź",
+   "category": "FISH",
+   "kcal": 161.0,
+   "protein": 16.3,
+   "carbs": 0.0,
+   "fat": 10.7,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.22,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "8e043966-12c8-571b-b319-e7b0658027b4",
+   "name": "Makrela",
+   "category": "FISH",
+   "kcal": 181.0,
+   "protein": 18.7,
+   "carbs": 0.0,
+   "fat": 11.9,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.23,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "042a077f-ea6e-5c94-867a-ce0a9a544dcf",
+   "name": "Pstrąg tęczowy",
+   "category": "FISH",
+   "kcal": 160.0,
+   "protein": 18.6,
+   "carbs": 0.0,
+   "fat": 9.6,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.13,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "aa36d7ed-42e9-51da-872e-f9243cb0be10",
+   "name": "Ciecierzyca",
+   "category": "GRAINS",
+   "kcal": 364.0,
+   "protein": 19.3,
+   "carbs": 46.0,
+   "fat": 6.0,
+   "fiber": 14.0,
+   "sugar": 7.0,
+   "salt": 0.06,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "8ffc70e5-9548-5adf-bfa8-d081959bf930",
+   "name": "Soczewica",
+   "category": "GRAINS",
+   "kcal": 340.0,
+   "protein": 25.4,
+   "carbs": 50.0,
+   "fat": 2.5,
+   "fiber": 11.0,
+   "sugar": 2.0,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "b7dc58c9-9632-5f0e-9a01-b75006de45c2",
+   "name": "Fasola",
+   "category": "GRAINS",
+   "kcal": 320.0,
+   "protein": 21.4,
+   "carbs": 46.0,
+   "fat": 1.6,
+   "fiber": 15.7,
+   "sugar": 2.5,
+   "salt": 0.03,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9e0e9e81-bcc7-517d-9de9-7ae4759fbb84",
+   "name": "Groch",
+   "category": "GRAINS",
+   "kcal": 335.0,
+   "protein": 23.8,
+   "carbs": 45.2,
+   "fat": 1.4,
+   "fiber": 15.0,
+   "sugar": 4.0,
+   "salt": 0.04,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "6d966518-17f9-5c8e-a4ef-dfa8f24cf080",
+   "name": "Soja",
+   "category": "GRAINS",
+   "kcal": 420.0,
+   "protein": 34.3,
+   "carbs": 17.0,
+   "fat": 19.6,
+   "fiber": 15.7,
+   "sugar": 7.3,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "0e2e1873-21f7-52ec-a8f6-612e5cb957ab",
+   "name": "Mleko 2%",
+   "category": "DAIRY",
+   "kcal": 51.0,
+   "protein": 3.4,
+   "carbs": 4.9,
+   "fat": 2.0,
+   "fiber": 0.0,
+   "sugar": 4.9,
+   "salt": 0.11,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "fbd248f8-ed71-546b-b200-24b64a329e95",
+   "name": "Mleko bezlaktozowe 2%",
+   "category": "DAIRY",
+   "kcal": 51.0,
+   "protein": 3.4,
+   "carbs": 4.9,
+   "fat": 2.0,
+   "fiber": 0.0,
+   "sugar": 4.9,
+   "salt": 0.11,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "c6eeb524-da77-5fef-966a-246e8992d63f",
+   "name": "Napój sojowy niesłodzony",
+   "category": "DRINKS",
+   "kcal": 33.0,
+   "protein": 3.3,
+   "carbs": 0.2,
+   "fat": 1.8,
+   "fiber": 0.5,
+   "sugar": 0.1,
+   "salt": 0.1,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "c8676203-e5bc-576a-9b46-e7080ea3c20b",
+   "name": "Napój migdałowy niesłodzony",
+   "category": "DRINKS",
+   "kcal": 14.0,
+   "protein": 0.5,
+   "carbs": 0.1,
+   "fat": 1.2,
+   "fiber": 0.3,
+   "sugar": 0.0,
+   "salt": 0.13,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "0a10e27b-7895-5ee7-8f96-8518856f15a8",
+   "name": "Napój owsiany niesłodzony",
+   "category": "DRINKS",
+   "kcal": 45.0,
+   "protein": 0.5,
+   "carbs": 7.0,
+   "fat": 1.3,
+   "fiber": 0.8,
+   "sugar": 3.5,
+   "salt": 0.1,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "16322969-8e95-5415-9c43-c4e820ff3426",
+   "name": "Orzechy laskowe",
+   "category": "NUTS",
+   "kcal": 640.0,
+   "protein": 14.4,
+   "carbs": 6.0,
+   "fat": 60.9,
+   "fiber": 8.9,
+   "sugar": 4.3,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "29edd787-b616-5ca4-9adb-615d8200d9d9",
+   "name": "Orzechy pistacjowe",
+   "category": "NUTS",
+   "kcal": 575.0,
+   "protein": 20.5,
+   "carbs": 17.0,
+   "fat": 46.0,
+   "fiber": 10.0,
+   "sugar": 7.7,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "24cadf34-3f8f-5dd1-be1e-09c6ef016d24",
+   "name": "Orzechy piniowe",
+   "category": "NUTS",
+   "kcal": 673.0,
+   "protein": 13.7,
+   "carbs": 9.4,
+   "fat": 68.4,
+   "fiber": 3.7,
+   "sugar": 3.6,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "3192f842-a263-50d1-b3a5-225d840c4d51",
+   "name": "Orzechy pekan",
+   "category": "NUTS",
+   "kcal": 691.0,
+   "protein": 9.2,
+   "carbs": 4.3,
+   "fat": 72.0,
+   "fiber": 9.6,
+   "sugar": 4.0,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "cc30a1a7-4947-572f-a0de-1032d421dca4",
+   "name": "Pestki słonecznika",
+   "category": "NUTS",
+   "kcal": 580.0,
+   "protein": 22.0,
+   "carbs": 12.0,
+   "fat": 50.0,
+   "fiber": 8.6,
+   "sugar": 2.6,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "9949ff3c-9a73-5faf-93d6-30e7bb7af995",
+   "name": "Pestki dyni",
+   "category": "NUTS",
+   "kcal": 565.0,
+   "protein": 27.0,
+   "carbs": 8.0,
+   "fat": 47.0,
+   "fiber": 6.0,
+   "sugar": 1.4,
+   "salt": 0.02,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "4ab428d2-d471-5c1c-b831-8401cfb976d2",
+   "name": "Olej z awokado",
+   "category": "FATS",
+   "kcal": 884.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 100.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "aea4279a-56cb-5782-9d66-e9af79822a7f",
+   "name": "Olej kokosowy",
+   "category": "FATS",
+   "kcal": 890.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 99.0,
+   "fiber": 0.0,
+   "sugar": 0.0,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "b9cea8d6-445d-55d8-b993-5d2db8a74389",
+   "name": "Pomarańcza",
+   "category": "FRUITS",
+   "kcal": 47.0,
+   "protein": 0.9,
+   "carbs": 9.4,
+   "fat": 0.2,
+   "fiber": 2.0,
+   "sugar": 8.5,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 240
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "dace6420-c976-5883-8379-37659ac41fd3",
+   "name": "Kaki",
+   "category": "FRUITS",
+   "kcal": 70.0,
+   "protein": 0.6,
+   "carbs": 15.0,
+   "fat": 0.2,
+   "fiber": 3.6,
+   "sugar": 12.5,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 185
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "f62a43cf-859f-56d9-9f98-a48eac4fc755",
+   "name": "Mandarynka",
+   "category": "FRUITS",
+   "kcal": 45.0,
+   "protein": 0.6,
+   "carbs": 9.3,
+   "fat": 0.2,
+   "fiber": 1.8,
+   "sugar": 9.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 90
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "abd2ade5-f495-52a1-8ba1-a821ebaa9b5b",
+   "name": "Brzoskwinia",
+   "category": "FRUITS",
+   "kcal": 42.0,
+   "protein": 0.9,
+   "carbs": 8.7,
+   "fat": 0.2,
+   "fiber": 1.5,
+   "sugar": 8.4,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 95
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "1f804cf4-95c6-5fae-970b-c8d15c0ef3f4",
+   "name": "Winogrona",
+   "category": "FRUITS",
+   "kcal": 70.0,
+   "protein": 0.5,
+   "carbs": 16.1,
+   "fat": 0.2,
+   "fiber": 0.9,
+   "sugar": 15.5,
+   "salt": 0.01,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "2528d5ac-eb0b-59c1-9223-c71219a077e8",
+   "name": "Grejpfrut",
+   "category": "FRUITS",
+   "kcal": 40.0,
+   "protein": 0.6,
+   "carbs": 7.9,
+   "fat": 0.2,
+   "fiber": 1.6,
+   "sugar": 7.0,
+   "salt": 0.0,
+   "units": [
+    {
+     "name": "sztuka",
+     "grams": 200
+    }
+   ],
+   "skipShopping": false
+  },
+  {
+   "id": "1d69405a-8967-5c65-ac08-6296217befb4",
+   "name": "Ananas",
+   "category": "FRUITS",
+   "kcal": 52.0,
+   "protein": 0.4,
+   "carbs": 12.4,
+   "fat": 0.2,
+   "fiber": 1.4,
+   "sugar": 9.9,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  },
+  {
+   "id": "6ccf26e6-9108-5f1f-ab8c-60e349a63024",
+   "name": "Czereśnie",
+   "category": "FRUITS",
+   "kcal": 62.0,
+   "protein": 1.0,
+   "carbs": 13.3,
+   "fat": 0.3,
+   "fiber": 2.1,
+   "sugar": 12.8,
+   "salt": 0.0,
+   "units": [],
+   "skipShopping": false
+  }
+ ],
+ "substituteGroups": [
+  {
+   "id": "ecff78a4-e39a-5432-80af-37d9e16070c5",
+   "name": "Warzywa",
+   "members": [
+    {
+     "ingredientId": "27fd6962-e84c-52bb-b21d-03cc3518b9f0",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "3bffc491-11f1-501e-bb00-b95590edd01e",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "058fc294-6858-5c0d-93e1-66efaf893a9d",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "64d0f5b5-5541-5846-8e08-f52534515f45",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "91c7ba57-7daa-50fc-a58f-c6873a458fc2",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "62baac16-b92f-5720-9e7d-27e27f9f2b1b",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "a1d5f04a-36c3-5a66-86ca-d18ac88bc3fa",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "4d2ef833-84e2-53ee-96a7-ac194724f773",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "0d659565-5091-5451-a4dc-193884715c89",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "9a884450-a934-58f4-8ca6-8e8671f3747f",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "ad3020c6-3877-510f-a67c-c602c1314ebc",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "32342e5f-fa98-5f17-979a-9af7b058214b",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "f0a8ea31-96e6-5995-8fb1-4af4b70536d4",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "9b63fde9-aca5-5daf-aab1-8675ed277af4",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "8b1384e6-0aa8-5824-a0c4-8656b416cd81",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "95292e2a-0742-5076-b831-08debfb52c92",
+   "name": "Warzywa liściaste",
+   "members": [
+    {
+     "ingredientId": "627164a2-90fa-5688-a73f-30ff6810fa1d",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "0affdf2b-bed9-57f1-bc33-32862cd5995b",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "e0b1a987-3e29-5d7b-87b4-c81fc8472c30",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "cb54940d-b6da-577b-9dd3-28f62436afee",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "55e18ccc-714f-5522-95ea-dd30ba1bf7ad",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "14b81065-01c9-5b0a-bed3-b27230051a1a",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "e8279548-7d7f-5a7f-916c-e7b7c8357bbc",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "409551bd-16a4-5401-9bc3-1273b4d16f5a",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "2a7e6b8f-9a76-5b0e-a0d3-fe9ac4200d1d",
+   "name": "Mąki",
+   "members": [
+    {
+     "ingredientId": "27b71d47-567d-5812-8aa4-5fd4a08057eb",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "0bc52b22-6b33-533b-8092-4a93e41269bc",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "484cfe7d-8651-5886-81af-09759df46fea",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "f282de93-3120-58f0-8d1e-43dfc2733355",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "57387c3d-5efa-5a1a-97d7-3f89712a1837",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "2df9bf3d-3c28-5061-87bd-96d68b96c8cc",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "2a84a89b-8cfe-5c1d-beb6-83dbc17d6d37",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "22182919-f56e-59a8-9aa4-36fc453234b6",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "02bcbd25-a778-5f7c-aa9d-17fb57dd8ce1",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "f6c8aa99-72c6-50bf-9918-5c749ea33d3b",
+   "name": "Płatki",
+   "members": [
+    {
+     "ingredientId": "d959be6e-e882-5b0b-9f97-f5518ac9a333",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "34d511fa-fa7c-5d07-8aca-b861c4df88df",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "a6798b20-7b5c-59c5-8d2d-404e611fef8c",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "47a7c1e5-6270-5538-823e-110ed59da465",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "63ba93a6-604f-5e6f-a657-3e39d9695961",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "db16ba0e-5d03-5589-8b85-6e48ddbbbd5b",
+   "name": "Ryż, kasze, makarony i ziemniaki",
+   "members": [
+    {
+     "ingredientId": "78bfa3d7-d951-5669-b9ba-bd7b977182e8",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "fd260a80-3152-5964-be68-cbb7123dea3d",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "6d0e278f-0782-52e0-8d82-ec48d9766249",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "ad70d46c-382d-5b8f-b7f3-c40fbeed74e3",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "70f07b54-3e2b-5967-980e-ddd4e9bc8631",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "b4b24886-b6c0-5d26-b057-1873222a0d64",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "ef34a6c4-6b31-5809-a3d1-9b613f0e08a3",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "99868d6c-5d6f-5e2b-ba5b-f091fdc729b1",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "5f419d3c-c42d-5bc9-b44f-b2db06857c4c",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "2ec82900-2544-5209-aa68-142e0273d3cd",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "dacba3a7-7591-5773-ac3a-8ab056373319",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "1166082e-3f84-5a3b-845a-be1c67173c17",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "2e076973-3420-536a-9f24-0c06bc81282a",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "3a3c1b65-753d-505a-bc83-a9bb0b4aa77a",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "0936b8b0-b5f3-5134-a3b0-61b64a2b4e47",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "b0f08b12-88b6-59d5-a120-ad44a31119b1",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "2cc097cc-d3e3-53f5-be81-b7fe22c9156e",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "6553ae7f-3510-5068-b94b-31809396ef16",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "d4b36f3c-d281-5ca1-a0ad-c993fcb99eff",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "a6346af1-15ed-51a6-a87f-cf19878ef94e",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "ca39afbc-7fd0-5f70-9d49-0211204cf581",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "31a623f9-af1f-5cd9-bfc1-b0bd1234381e",
+     "equivalentGrams": 100.0
+    },
+    {
+     "ingredientId": "83f30b13-c122-557f-88b1-30c7f5dd5397",
+     "equivalentGrams": 475.0
+    },
+    {
+     "ingredientId": "fdbe0a4b-f15f-5b91-a7ca-09d5f15c2168",
+     "equivalentGrams": 475.0
+    },
+    {
+     "ingredientId": "75743d97-4e71-5230-bc83-9b9125169e3c",
+     "equivalentGrams": 475.0
+    }
+   ]
+  },
+  {
+   "id": "8afc2af8-403f-55e9-8f68-438dff73fc52",
+   "name": "Pieczywo",
+   "members": [
+    {
+     "ingredientId": "f57a8bdc-41e9-51ec-a65b-33dbbb1fcd36",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "bcf1fb39-db1e-546f-bba4-8597cfd58ed6",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "7b3b54c8-5984-59c9-b4d5-45e18d31223d",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "b33a7b0e-477b-5910-9941-b8fc4573b7af",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "90fbdf1d-605d-5118-96c0-513fb2d8db21",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "3888a2f5-a809-599b-83d4-d6735b88a584",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "15f1aef7-ab54-5a07-a7f6-ed8cf64a1636",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "d8d5bc2b-6744-5f21-885e-501c24d262a0",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "66a0ecdf-6d5f-5025-861b-df9045ec0917",
+   "name": "Pasty",
+   "members": [
+    {
+     "ingredientId": "6f941462-64b2-5eec-95d0-510856505560",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "1857187d-0cf3-56a7-a687-51af57d8c481",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "3e3c7db4-736c-5112-b900-76f56f643abd",
+   "name": "Miód i syropy",
+   "members": [
+    {
+     "ingredientId": "3fac6f75-8396-54bc-b186-7ef305cc0018",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "80e51aa8-4e9c-59f8-83b2-6f9d7e0faab4",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "fac2f94a-1212-5c7b-9710-d7b5f7b8a5b7",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "61216b9d-1f03-5e78-a704-bf6baf1b02fd",
+   "name": "Chude mięso i zamienniki",
+   "members": [
+    {
+     "ingredientId": "9d595e43-3942-5a36-88a7-1fb0b3fd4767",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "ae5354a3-8206-5bc0-8a41-5c1d7e96800b",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "8d5728bd-37a2-54f4-a003-daa57c4674f1",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "3296a448-0ce7-54e3-addd-5feca274dabc",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "f5de7927-c11b-5fdd-bd54-93ec67bd3a76",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "e22560e8-924c-5448-a33c-94637418558d",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "697a8579-9648-51a2-a892-2b89edfeab0e",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "94e786c5-e3ce-52b4-9175-879d2cce7365",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "c14ac6cb-d05c-5679-9eb2-277ecd15dea1",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "dd3a8923-4dab-54f0-8e53-1908853ee00e",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "f13552e4-a1b1-5bfb-905b-e5c75e697477",
+   "name": "Chude ryby",
+   "members": [
+    {
+     "ingredientId": "203ffef9-e403-5b7b-ac6a-f1f66e924fbc",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "110638c7-6db6-5bdd-bbcd-f9c9f96d882e",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "a00e961d-9f26-534a-a8dd-95640ffc31d2",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "d1be9bc8-4334-5853-8d5d-65f19ecbcaac",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "f6a6d3aa-16a7-509f-89e8-04f6cb648d1d",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "000bf85f-fa76-5731-9ff5-ad4b28612462",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "dd3a8923-4dab-54f0-8e53-1908853ee00e",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "a7a339fb-5367-59c9-bdf9-fecfbd1dd8ce",
+   "name": "Tłuste ryby",
+   "members": [
+    {
+     "ingredientId": "abd41480-4e28-54db-9a6e-a8167eed7963",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "9444f727-0e89-50c6-ad52-692fde0e5761",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "18818d01-193c-554e-af34-4c002fde6867",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "8e043966-12c8-571b-b319-e7b0658027b4",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "042a077f-ea6e-5c94-867a-ce0a9a544dcf",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "ca7528f0-a808-55e7-ac95-6ba53c3d6c51",
+   "name": "Strączki",
+   "members": [
+    {
+     "ingredientId": "aa36d7ed-42e9-51da-872e-f9243cb0be10",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "8ffc70e5-9548-5adf-bfa8-d081959bf930",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "b7dc58c9-9632-5f0e-9a01-b75006de45c2",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "9e0e9e81-bcc7-517d-9de9-7ae4759fbb84",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "6d966518-17f9-5c8e-a4ef-dfa8f24cf080",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "089eee00-e4a5-5d2c-9e1c-85a3e2c2a3d9",
+   "name": "Serki i tofu",
+   "members": [
+    {
+     "ingredientId": "358a29ff-e24a-55f9-b0a7-b714f69db17e",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "a279f5f6-8613-519a-b786-25abaef515f6",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "c14ac6cb-d05c-5679-9eb2-277ecd15dea1",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "fb729071-552b-5504-99a8-ed19c321baa4",
+   "name": "Mleko i napoje roślinne",
+   "members": [
+    {
+     "ingredientId": "0e2e1873-21f7-52ec-a8f6-612e5cb957ab",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "103eeac3-0643-5c19-987f-e4399fd1bdf8",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "fbd248f8-ed71-546b-b200-24b64a329e95",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "c6eeb524-da77-5fef-966a-246e8992d63f",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "c8676203-e5bc-576a-9b46-e7080ea3c20b",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "0a10e27b-7895-5ee7-8f96-8518856f15a8",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "252aa16a-f049-5b0f-968f-4509c7c6828b",
+   "name": "Orzechy, pestki i nasiona",
+   "members": [
+    {
+     "ingredientId": "647462ab-b3e6-51ba-9671-2c581a03c95c",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "7b9d9a81-3935-54a6-91bf-afe139dab157",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "16322969-8e95-5415-9c43-c4e820ff3426",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "29edd787-b616-5ca4-9adb-615d8200d9d9",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "24cadf34-3f8f-5dd1-be1e-09c6ef016d24",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "3192f842-a263-50d1-b3a5-225d840c4d51",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "080d153c-20e6-5f15-9a1f-4b7c1ae42c53",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "d7eac5fe-892b-557b-8f9a-dc99a40a3adf",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "efd35add-c1b9-57da-88c9-de5153b26ab7",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "cc30a1a7-4947-572f-a0de-1032d421dca4",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "9949ff3c-9a73-5faf-93d6-30e7bb7af995",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "852a7ad0-4259-5206-b4af-0f80a44e3436",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "d8470ecb-9a44-536d-95e5-34d37086106c",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "25b68a2c-d960-5348-bdad-66563a1c8699",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "93361523-3575-5c42-949d-b3e7f3e928d1",
+   "name": "Oleje i masło",
+   "members": [
+    {
+     "ingredientId": "d365dc68-6c96-56c2-941c-e10eb41f3421",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "381e9143-d565-579d-9048-06c4a9f8d640",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "4ab428d2-d471-5c1c-b831-8401cfb976d2",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "aea4279a-56cb-5782-9d66-e9af79822a7f",
+     "equivalentGrams": null
+    },
+    {
+     "ingredientId": "cb19f4c3-827b-5dc6-b55c-c926196d06c0",
+     "equivalentGrams": null
+    }
+   ]
+  },
+  {
+   "id": "c5c5b807-45aa-5bdd-82fc-46c53454e453",
+   "name": "Owoce",
+   "members": [
+    {
+     "ingredientId": "f2909248-1918-5099-b4e2-0d62df06c0a9",
+     "equivalentGrams": 120.0
+    },
+    {
+     "ingredientId": "6fa7686d-05df-52cd-9a07-f8953b85689f",
+     "equivalentGrams": 230.0
+    },
+    {
+     "ingredientId": "b9cea8d6-445d-55d8-b993-5d2db8a74389",
+     "equivalentGrams": 240.0
+    },
+    {
+     "ingredientId": "dace6420-c976-5883-8379-37659ac41fd3",
+     "equivalentGrams": 140.0
+    },
+    {
+     "ingredientId": "f62a43cf-859f-56d9-9f98-a48eac4fc755",
+     "equivalentGrams": 180.0
+    },
+    {
+     "ingredientId": "abd2ade5-f495-52a1-8ba1-a821ebaa9b5b",
+     "equivalentGrams": 235.0
+    },
+    {
+     "ingredientId": "5e8d80c7-1fd9-547a-8331-8c5f523a6e75",
+     "equivalentGrams": 200.0
+    },
+    {
+     "ingredientId": "33f2d4f2-7a0a-56e8-9db4-6eeb46b63cc1",
+     "equivalentGrams": 160.0
+    },
+    {
+     "ingredientId": "9bfe6dcc-95d9-533d-80ef-3e515c1e7517",
+     "equivalentGrams": 270.0
+    },
+    {
+     "ingredientId": "723874ab-7281-5ec5-94be-7f3e970c394e",
+     "equivalentGrams": 355.0
+    },
+    {
+     "ingredientId": "1f804cf4-95c6-5fae-970b-c8d15c0ef3f4",
+     "equivalentGrams": 150.0
+    },
+    {
+     "ingredientId": "2528d5ac-eb0b-59c1-9223-c71219a077e8",
+     "equivalentGrams": 300.0
+    },
+    {
+     "ingredientId": "777d550c-854c-58af-af11-1954fb621a3c",
+     "equivalentGrams": 170.0
+    },
+    {
+     "ingredientId": "ab3f9cce-fd3a-56a1-bcd0-57b5172da7a3",
+     "equivalentGrams": 240.0
+    },
+    {
+     "ingredientId": "1d69405a-8967-5c65-ac08-6296217befb4",
+     "equivalentGrams": 210.0
+    },
+    {
+     "ingredientId": "39125b16-fb95-54ad-a615-cfa6259f11c6",
+     "equivalentGrams": 205.0
+    },
+    {
+     "ingredientId": "6ccf26e6-9108-5f1f-ab8c-60e349a63024",
+     "equivalentGrams": 210.0
+    }
+   ]
+  }
+ ]
+}

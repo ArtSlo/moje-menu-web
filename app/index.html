@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Moje Menu</title>
+  <meta name="description" content="Przepisy, plan posiłków, listy zakupów i spiżarnia. Działa bez internetu i bez konta.">
+  <meta name="theme-color" content="#f8faf3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11140e" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Moje Menu">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="root"><p class="loading">Wczytywanie…<small>Jeśli to trwa długo, zaktualizuj system: potrzebny jest iOS 16.4 lub nowszy.</small></p></div>
+  <div id="print"></div>
+  <noscript>Ta aplikacja wymaga JavaScriptu.</noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

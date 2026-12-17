@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Moje Menu",
+  "short_name": "Moje Menu",
+  "description": "Przepisy, plan posiłków, listy zakupów i spiżarnia. Działa bez internetu i bez konta.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8faf3",
+  "theme_color": "#f8faf3",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

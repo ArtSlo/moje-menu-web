@@ -1,0 +1,11 @@
+{
+  "name": "moje-menu-web",
+  "version": "1.8.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory app",
+    "test": "node --test"
+  }
+}
