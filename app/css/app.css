@@ -17,7 +17,7 @@ html { -webkit-text-size-adjust: 100%; background: var(--bg); }
 body { font: 17px/1.4 system-ui, sans-serif; color: var(--text); background: var(--bg); overflow-wrap: anywhere; -webkit-tap-highlight-color: transparent; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { border: 0; background: none; padding: 0; text-align: inherit; cursor: pointer; touch-action: manipulation; }
-button:disabled { opacity: .38; cursor: default; }
+button:disabled { opacity: .38; cursor: default; } button[aria-busy='true'] { opacity: 1; }
 a { color: var(--primary); text-decoration: none; }
 :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
 h1 { font-size: 1.2rem; } h2 { font-size: 1.05rem; } h3 { font-size: 1rem; }
@@ -99,6 +99,10 @@ input[type='checkbox']:not([role='switch']), input[type='radio'] { width: 23px; 
 .progress { height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--primary) 22%, transparent); overflow: hidden; }
 .progress > div { height: 100%; border-radius: 3px; background: var(--primary); } .over > div { background: var(--error); }
 .stats { display: grid; gap: 6px; }
+
+.working { display: flex; align-items: center; gap: 10px; color: var(--primary); font-weight: 600; } .card[inert] { opacity: .4; }
+.spinner { display: inline-block; width: 18px; height: 18px; flex: none; vertical-align: -3px; border: 2.5px solid color-mix(in srgb, currentColor 25%, transparent); border-top-color: currentColor; border-radius: 50%; animation: spin .9s linear infinite; }
+@keyframes spin { to { transform: rotate(1turn); } }
 
 /* Pola; 16 px i więcej, inaczej iPhone powiększa stronę po dotknięciu pola */
 .field { display: grid; gap: 4px; align-content: start; min-width: 0; } .field > span { font-size: .82rem; color: var(--muted); }

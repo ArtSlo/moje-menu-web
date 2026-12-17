@@ -92,18 +92,26 @@ export function rankByPantry(recipes, { pantry, groups, ingredients, servings, i
 export const SERVINGS = [0.5, 1, 1.5, 2];
 const MAX_ROUNDS = 10;
 
-/** Odchyłka od celu. Niedobór białka boli bardziej niż nadmiar; w węglowodanach i tłuszczu odwrotnie. */
-export function distance(total, goal) {
-  const part = (value, target, under, over) => {
-    if (target == null || target <= 0) return 0;
-    const relative = (value - target) / target;
-    return relative < 0 ? -relative * under : relative * over;
+/** [wartość, waga niedoboru, waga nadmiaru]. Niedobór białka boli bardziej niż nadmiar; w węglowodanach i tłuszczu odwrotnie. */
+const WEIGHTS = [['kcal', 4, 5], ['protein', 1.5, 0.3], ['carbs', 0.5, 1], ['fat', 0.5, 1], ['fiber', 0.7, 0], ['sugar', 0, 0.7], ['salt', 0, 0.7]];
+const valuesOf = (nutrition) => WEIGHTS.map(([key]) => nutrition[key] ?? 0);
+
+/** Funkcja (a, b, count) -> odchyłka sumy wartości a + b od celu; liczy się count pierwszych wartości z WEIGHTS. */
+function distanceFrom(goal) {
+  const targets = valuesOf(goal);
+  return (a, b, count = WEIGHTS.length) => {
+    let sum = 0;
+    for (let i = 0; i < count; i++) {
+      const target = targets[i];
+      if (target <= 0) continue;
+      const relative = (a[i] + b[i] - target) / target;
+      sum += relative < 0 ? -relative * WEIGHTS[i][1] : relative * WEIGHTS[i][2];
+    }
+    return sum;
   };
-  return part(total.kcal, goal.kcal, 4, 5) + part(total.protein, goal.protein, 1.5, 0.3) +
-    part(total.carbs, goal.carbs, 0.5, 1) + part(total.fat, goal.fat, 0.5, 1) +
-    part(total.fiber ?? 0, goal.fiber, 0.7, 0) + part(total.sugar ?? 0, goal.sugar, 0, 0.7) +
-    part(total.salt ?? 0, goal.salt, 0, 0.7);
 }
+const NOTHING = valuesOf(ZERO);
+export const distance = (total, goal) => distanceFrom(goal)(valuesOf(total), NOTHING);
 
 /** Pierwszy element o najmniejszej wartości. */
 function minBy(items, value) {
@@ -131,6 +139,46 @@ function penalties(recipes, { recent, seen, pantry, expiring, groups, ingredient
 }
 
 /**
+ * Szuka w jednym posiłku opcji najlepszej do reszty dnia (rest: {values, penalty}); przy remisie zostaje current, a potem
+ * wygrywa wcześniejsza. Same kalorie dają dolną granicę oceny, więc przeglądamy opcje od najbliższych brakującym kaloriom
+ * i kończymy, gdy dalsze nie mają szans. only ogranicza wybór do podanych opcji.
+ */
+function bestOption(options, goal, distanceOf) {
+  const byKcal = [...options].sort((a, b) => a.values[0] - b.values[0] || a.index - b.index);
+  const lowestPenalty = byKcal.reduce((lowest, option) => Math.min(lowest, option.penalty), Infinity);
+  return (rest, current, only) => {
+    let best = current;
+    let lowest = distanceOf(rest.values, current.values) + rest.penalty + current.penalty;
+    const consider = (option) => {
+      const value = distanceOf(rest.values, option.values) + rest.penalty + option.penalty;
+      if (value < lowest || (value === lowest && best !== current && option.index < best.index)) [best, lowest] = [option, value];
+    };
+    if (only) {
+      only.forEach(consider);
+      return best;
+    }
+    const hasChance = (option) => distanceOf(rest.values, option.values, 1) + rest.penalty + lowestPenalty <= lowest + ROUNDING;
+    const middle = firstAtLeast(byKcal, goal.kcal - rest.values[0]);
+    for (let i = middle; i < byKcal.length && hasChance(byKcal[i]); i++) consider(byKcal[i]);
+    for (let i = middle - 1; i >= 0 && hasChance(byKcal[i]); i--) consider(byKcal[i]);
+    return best;
+  };
+}
+const ROUNDING = 1e-9;
+
+/** Wyszukiwanie binarne w opcjach posortowanych po kaloriach. */
+function firstAtLeast(byKcal, kcal) {
+  let low = 0;
+  let high = byKcal.length;
+  while (low < high) {
+    const middle = (low + high) >> 1;
+    if (byKcal[middle].values[0] < kcal) low = middle + 1;
+    else high = middle;
+  }
+  return low;
+}
+
+/**
  * Dobiera przepisy i porcje tak, by dzień trafił w cel. Pełny przegląd to miliony kombinacji, więc szukamy lokalnie:
  * dla każdego przepisu jako punktu wyjścia poprawiamy kolejno posiłki, aż żadna pojedyncza zmiana nie pomaga.
  *
@@ -140,36 +188,44 @@ function penalties(recipes, { recent, seen, pantry, expiring, groups, ingredient
  */
 export function suggestDay(recipes, { slots, goal, ingredients, groups = [], fixed = ZERO, recent = new Set(), seen = [], pantry = null, expiring = new Set() }) {
   const penaltyOf = penalties(recipes, { recent, seen, pantry, expiring, groups, ingredients });
-  const perServing = new Map(recipes.map((recipe) => [recipe.id, recipeNutrition(recipe, ingredients)]));
   const options = MEAL_TYPES.filter((type) => slots.has(type)).map((mealType) =>
-    recipes.filter((recipe) => recipe.mealType === mealType).flatMap((recipe) =>
-      SERVINGS.map((servings) => ({
-        mealType, recipe, servings,
-        nutrition: scaleNutrition(perServing.get(recipe.id), servings), penalty: penaltyOf(recipe, servings),
-      }))));
+    recipes.filter((recipe) => recipe.mealType === mealType).flatMap((recipe) => {
+      const perServing = recipeNutrition(recipe, ingredients);
+      return SERVINGS.map((servings) => (
+        { mealType, recipe, servings, values: valuesOf(scaleNutrition(perServing, servings)), penalty: penaltyOf(recipe, servings) }));
+    }).map((option, index) => ({ ...option, index })));
   if (!options.length || options.some((slot) => !slot.length)) return null;
 
-  const score = (day) =>
-    distance(day.reduce((sum, option) => addNutrition(sum, option.nutrition), fixed), goal) + day.reduce((sum, option) => sum + option.penalty, 0);
+  const distanceOf = distanceFrom(goal);
+  const start = valuesOf(fixed);
+  const searches = options.map((slot) => bestOption(slot, goal, distanceOf));
+  /** Suma dnia bez posiłku o numerze skipped. */
+  const sumOf = (day, skipped) => {
+    const values = [...start];
+    let penalty = 0;
+    day.forEach((option, index) => {
+      if (index === skipped) return;
+      for (let i = 0; i < values.length; i++) values[i] += option.values[i];
+      penalty += option.penalty;
+    });
+    return { values, penalty };
+  };
+  const score = (day) => {
+    const { values, penalty } = sumOf(day);
+    return distanceOf(values, NOTHING) + penalty;
+  };
 
-  /** Przepis start zostaje na swoim miejscu (zmieniają się najwyżej jego porcje), reszta jest dobierana. */
-  const improve = (startSlot, start) => {
+  /** Przepis first zostaje na swoim miejscu (zmieniają się najwyżej jego porcje), reszta jest dobierana. */
+  const improve = (startSlot, first) => {
     const day = options.map((slot) => slot.find((option) => option.servings === 1));
-    day[startSlot] = start;
-    let best = score(day);
-    for (let round = 0; round < MAX_ROUNDS; round++) {
-      const before = best;
-      options.forEach((slot, index) => {
-        for (const candidate of slot) {
-          if (index === startSlot && candidate.recipe.id !== start.recipe.id) continue;
-          const previous = day[index];
-          day[index] = candidate;
-          const value = score(day);
-          if (value < best) best = value;
-          else day[index] = previous;
-        }
-      });
-      if (best === before) break;
+    day[startSlot] = first;
+    const ownServings = options[startSlot].filter((option) => option.recipe === first.recipe);
+    // Posiłek dobrany do niezmienionej reszty dnia już się nie zmieni, więc wystarczy jedno okrążenie bez zmian
+    for (let step = 0, unchanged = 0; step < MAX_ROUNDS * day.length && unchanged < day.length; step++) {
+      const slot = step % day.length;
+      const best = searches[slot](sumOf(day, slot), day[slot], slot === startSlot ? ownServings : null);
+      unchanged = best === day[slot] ? unchanged + 1 : 0;
+      day[slot] = best;
     }
     return day;
   };
@@ -194,7 +250,14 @@ export function fitPortions(perServing, goal, fixed = ZERO) {
       0.04 * servings.reduce((sum, value) => sum + Math.abs(value - 1), 0));
 }
 
-// --- Filtr po składnikach ---
+// --- Filtry ---
+
+/** Przepisy należące do któregokolwiek z zestawów; bez wybranych zestawów wszystkie. */
+export function inSets(recipes, sets) {
+  if (!sets.length) return recipes;
+  const ids = new Set(sets.flatMap((set) => set.recipeIds));
+  return recipes.filter((recipe) => ids.has(recipe.id));
+}
 
 /** Przepisy, w których są wszystkie podane składniki. */
 export const withIngredients = (recipes, ids) =>

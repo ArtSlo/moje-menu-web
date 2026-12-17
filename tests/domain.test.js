@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { count, findTimers, matchesQuery, money, number, parseAmount, recipeAmount, shoppingAmount, weight } from '../app/src/domain/text.js';
 import { addDays, dayLabel, isDate, weekStart } from '../app/src/domain/dates.js';
 import { consume, costOf, freshness, indexById, mergeBatches, recipeNutrition, withExpiry } from '../app/src/domain/model.js';
-import { fitPortions, ingredientUsage, rankByPantry, substitutions, suggestDay, withIngredients } from '../app/src/domain/meals.js';
+import { fitPortions, inSets, ingredientUsage, rankByPantry, substitutions, suggestDay, withIngredients } from '../app/src/domain/meals.js';
 import { addMissing, decodeList, encodeList, generateList, normalizeBarcode } from '../app/src/domain/shopping.js';
 import { batch, ingredient, item, recipe } from './fixtures.js';
 
@@ -125,4 +125,10 @@ test('kody kreskowe: cyfra kontrolna i zapis UPC', () => {
   assert.equal(normalizeBarcode('5901234123457'), '5901234123457');
   assert.equal(normalizeBarcode('036000291452'), '0036000291452');
   assert.equal(normalizeBarcode('5901234123458'), null);
+});
+
+test('wybrane zestawy ograniczają przepisy, a bez wyboru są wszystkie', () => {
+  const all = ['a', 'b', 'c', 'd'].map((id) => recipe(id, []));
+  const pick = (...sets) => inSets(all, sets.map((recipeIds) => ({ recipeIds }))).map(({ id }) => id).join('');
+  assert.deepEqual([pick(['c', 'a', 'usunięty']), pick(['a', 'c'], ['a', 'd']), pick([]), pick()], ['ac', 'acd', '', 'abcd']);
 });

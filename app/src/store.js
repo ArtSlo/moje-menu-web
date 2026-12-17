@@ -9,7 +9,7 @@ import { sortedByName } from './domain/text.js';
 const DATABASE = 'moje-menu';
 /** Podnieś po każdej zmianie data/catalog.json (tak samo jak w aplikacji na Androida). */
 const CATALOG_VERSION = 2;
-const DEFAULTS = { ...EMPTY, settings: { soonDays: 3, catalog: 0, since: 0, lastBackup: 0 } };
+const DEFAULTS = { ...EMPTY, settings: { suggestSets: [], soonDays: 3, catalog: 0, since: 0, lastBackup: 0 } };
 
 const done = (request) => new Promise((resolve, reject) => {
   request.onsuccess = () => resolve(request.result);
@@ -133,4 +133,5 @@ export const allIngredients = derived('ingredients', (items) => sortedByName(ite
 export const allRecipes = derived('recipes', (items) => sortedByName(items));
 export const allPeople = derived('people', (items) => sortedByName(items));
 export const allGroups = derived('substituteGroups', (items) => sortedByName(items));
+export const allSets = derived('recipeSets', (items) => sortedByName(items));
 export const allLists = derived('shoppingLists', (items) => [...items].sort((a, b) => b.createdAt - a.createdAt));

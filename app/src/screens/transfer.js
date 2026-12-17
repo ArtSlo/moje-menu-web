@@ -8,12 +8,13 @@ import { Button, Dialog, Screen, Section, Switch, html, openDialog, toast } from
 import { InstallHint, deliverFile, pickFile } from '../ui/platform.js';
 
 const PARTS = [
-  ['ingredients', 'Składniki i zamienniki'], ['recipes', 'Przepisy'], ['shoppingLists', 'Listy zakupów'],
+  ['ingredients', 'Składniki i zamienniki'], ['recipes', 'Przepisy i zestawy'], ['shoppingLists', 'Listy zakupów'],
   ['mealPlan', 'Plan posiłków'], ['pantry', 'Spiżarnia'], ['goal', 'Dzienny cel i domownicy'],
 ];
 const STATS = [
   ['ingredients', 'Składniki'], ['substituteGroups', 'Grupy zamienników'], ['recipes', 'Przepisy'], ['shoppingLists', 'Listy zakupów'],
   ['mealPlan', 'Plan posiłków'], ['pantry', 'Spiżarnia'], ['goal', 'Dzienny cel'], ['people', 'Domownicy'], ['priceHistory', 'Historia cen'],
+  ['recipeSets', 'Zestawy przepisów'],
 ];
 const ERRORS = {
   'not-a-bundle': 'To nie jest plik z danymi Moje Menu.',

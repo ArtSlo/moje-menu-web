@@ -45,6 +45,7 @@ function merge(strategy) {
 /** Treść bez pól, które nie są różnicą w danych: ulubionych i lokalnego rozliczenia ze spiżarnią. */
 const recipeContent = ({ favorite: _, ...recipe }) => recipe;
 const entryContent = ({ used: _, ...entry }) => ({ ...entry, eatenBy: [...entry.eatenBy].sort() });
+const setContent = (set) => ({ ...set, recipeIds: [...set.recipeIds].sort() });
 const by = (content) => (a, b) => isSame(content(a), content(b));
 
 /** Zwraca {toSave, stats}; niczego nie zmienia. */
@@ -118,6 +119,14 @@ export function planImport(incoming, local, strategy) {
   }
 
   const knownRecipes = new Set([...localRecipes.keys(), ...incoming.recipes.map((recipe) => recipe.id)]);
+  // Zestawy dopasowujemy jak domowników: po id, a potem po nazwie
+  const sets = merge(strategy);
+  for (const set of unique(incoming.recipeSets, (s) => s.id)) {
+    const mine = local.recipeSets.find((s) => s.id === set.id) ?? local.recipeSets.find((s) => normalized(s.name) === normalized(set.name));
+    const theirs = { ...set, id: mine?.id ?? set.id, recipeIds: set.recipeIds.filter((id) => knownRecipes.has(id)) };
+    sets.add(mine, theirs, { same: by(setContent), copy: (s) => ({ ...s, id: newId(), name: s.name + COPY_SUFFIX }) });
+  }
+
   const localPlan = indexById(local.mealPlan);
   const plan = merge(strategy);
   for (const entry of unique(incoming.mealPlan, (e) => e.id)) {
@@ -151,11 +160,13 @@ export function planImport(incoming, local, strategy) {
     toSave: {
       ingredients: ingredients.toSave, substituteGroups: groups.toSave, recipes: recipes.toSave, shoppingLists: lists.toSave,
       mealPlan: plan.toSave, pantry: pantry.toSave.flat(), goal: goal.toSave[0] ?? null, people: people.toSave, priceHistory: newPoints,
+      recipeSets: sets.toSave,
     },
     stats: {
       ingredients: ingredients.stats, substituteGroups: groups.stats, recipes: recipes.stats, shoppingLists: lists.stats,
       mealPlan: plan.stats, pantry: pantry.stats, goal: goal.stats, people: people.stats,
       priceHistory: { added: newPoints.length, conflicting: 0, unchanged: points.length - newPoints.length },
+      recipeSets: sets.stats,
     },
   };
 }

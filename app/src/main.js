@@ -9,6 +9,7 @@ import { GroupScreen, GroupsScreen, IngredientScreen, IngredientsScreen, PricesS
 import { MatchScreen, PantryScreen } from './screens/pantry.js';
 import { HouseholdScreen, PlannerScreen, SuggestScreen } from './screens/planner.js';
 import { RecipeEditScreen, RecipeScreen, RecipesScreen } from './screens/recipes.js';
+import { SetScreen, SetsScreen } from './screens/sets.js';
 import { ListScreen, NewListScreen, ShoppingScreen } from './screens/shopping.js';
 import { TransferScreen } from './screens/transfer.js';
 
@@ -18,6 +19,9 @@ const ROUTES = [
   ['/przepis/nowy', RecipeEditScreen, 'recipes'],
   ['/przepis/:id', RecipeScreen, 'recipes'],
   ['/przepis/:id/edycja', RecipeEditScreen, 'recipes'],
+  ['/zestawy', SetsScreen, 'recipes'],
+  ['/zestaw/nowy', SetScreen, 'recipes'],
+  ['/zestaw/:id', SetScreen, 'recipes'],
   ['/gotuj/:id', CookingScreen, 'recipes'],
   ['/dane', TransferScreen, 'recipes'],
   ['/plan', PlannerScreen, 'plan'],

@@ -13,6 +13,7 @@ import {
 import { AmountFields, MEAL_NAMES, SelectedIngredients, amountInput, askDate, askIngredientFilter, costText, detailsText, ingredientName, nutritionText, pickIngredient, recipeLine } from '../ui/menu.js';
 import { InstallHint, Photo, deliverFile, importPhoto, pickFile, print } from '../ui/platform.js';
 import { go, leave, useGuard } from '../ui/router.js';
+import { addToSet } from './sets.js';
 
 const knownTags = () => unique(allRecipes().flatMap((recipe) => recipe.tags)).sort((a, b) => a.localeCompare(b, 'pl'));
 const toggled = (items, item) => (items.includes(item) ? items.filter((other) => other !== item) : [...items, item]);
@@ -42,15 +43,18 @@ export function RecipesScreen() {
     <${SelectedIngredients} ids=${chosen} onRemove=${(id) => set({ ingredients: chosen.filter((other) => other !== id) })} />`;
 
   if (selected) {
+    const picked = new Set(selected);
     return html`
       <${Screen} title=${`Wybrano: ${selected.length}`} actions=${html`
         <${IconButton} icon="share" label="Udostępnij" disabled=${!selected.length}
-          onClick=${() => sendRecipes(recipes.filter((recipe) => selected.includes(recipe.id)), 'przepisy')} />
+          onClick=${() => sendRecipes(recipes.filter((recipe) => picked.has(recipe.id)), 'przepisy')} />
         <${IconButton} icon="close" label="Zakończ wybieranie" onClick=${() => setSelected(null)} />`}
-        footer=${html`<${Button} kind="filled" disabled=${!selected.length} onClick=${() => go('/zakupy/nowe', { przepisy: selected.join(',') })}>Utwórz listę zakupów<//>`}>
+        footer=${html`<${Button} disabled=${!selected.length} onClick=${async () => (await addToSet(selected)) && setSelected(null)}>Dodaj do zestawu<//>
+          <${Button} kind="filled" disabled=${!selected.length} onClick=${() => go('/zakupy/nowe', { przepisy: selected.join(',') })}>Utwórz listę zakupów<//>`}>
         ${search}
+        ${visible.some((recipe) => !picked.has(recipe.id)) && html`<${Button} icon="check" onClick=${() => setSelected([...new Set([...selected, ...visible.map((recipe) => recipe.id)])])}>Zaznacz wszystkie widoczne (${visible.length})<//>`}
         <ul class="list">${visible.map((recipe) => html`<li key=${recipe.id}><label class="row check">
-          <input type="checkbox" checked=${selected.includes(recipe.id)} onChange=${() => setSelected(toggled(selected, recipe.id))} />
+          <input type="checkbox" checked=${picked.has(recipe.id)} onChange=${() => setSelected(toggled(selected, recipe.id))} />
           <span>${recipe.name}<small>${recipeLine(recipe)}</small></span></label></li>`)}</ul>
       <//>`;
   }
@@ -59,6 +63,7 @@ export function RecipesScreen() {
       <${IconButton} icon="add" label="Nowy przepis" onClick=${() => go('/przepis/nowy')} />
       <${Menu} items=${[
         recipes.length && { label: 'Wybierz kilka przepisów', icon: 'check', run: () => setSelected([]) },
+        { label: 'Zestawy przepisów', icon: 'sets', run: () => go('/zestawy') },
         { label: 'Import, eksport i kopia danych', icon: 'transfer', run: () => go('/dane') },
       ]} />`}>
       <${BackupReminder} />
@@ -126,6 +131,7 @@ export function RecipeScreen({ id, query }) {
       <${FavoriteButton} recipe=${recipe} />
       <${Menu} items=${[
         { label: 'Edytuj', icon: 'edit', run: () => go(`/przepis/${id}/edycja`) },
+        { label: 'Dodaj do zestawu', icon: 'sets', run: () => addToSet([id]) },
         { label: 'Wyślij do innej aplikacji Moje Menu', icon: 'share', run: () => sendRecipes([recipe], recipe.name) },
         { label: 'Drukuj lub zapisz PDF', icon: 'copy', run: () => print(html`<${PrintedRecipe} recipe=${recipe} servings=${servings} />`) },
         { label: 'Usuń', icon: 'trash', danger: true, run: remove },

@@ -3,6 +3,7 @@
 /** mianownik l. poj., mianownik l. mn. (2-4), dopełniacz l. mn. (5+), dopełniacz l. poj. (ułamki) */
 const INFLECTIONS = new Map([
   ['sztuka', 'sztuki', 'sztuk', 'sztuki'],
+  ['przepis', 'przepisy', 'przepisów', 'przepisu'],
   ['łyżka', 'łyżki', 'łyżek', 'łyżki'],
   ['łyżeczka', 'łyżeczki', 'łyżeczek', 'łyżeczki'],
   ['szklanka', 'szklanki', 'szklanek', 'szklanki'],

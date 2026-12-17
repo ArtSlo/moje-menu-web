@@ -2,6 +2,7 @@
 import { today as todayDate, addDays, daysBetween, period } from './dates.js';
 import { consume, eatersOf, gramsFor, isCooked, mergeBatches, servingsOf, withoutPerson } from './model.js';
 import { isSame } from './importer.js';
+import { normalized } from './text.js';
 
 const newId = () => crypto.randomUUID();
 
@@ -143,9 +144,22 @@ export const addBarcode = (state, id, barcode) => ({
 // --- Pozostałe rekordy ---
 
 export const saveRecipe = (state, recipe) => ({ ...state, recipes: upsert(state.recipes, [recipe]) });
-/** Przepis znika też z planu; zapisane listy zakupów pozostają. */
-export const deleteRecipe = (state, id) =>
-  ({ ...state, recipes: without(state.recipes, id), mealPlan: state.mealPlan.filter((entry) => entry.recipeId !== id) });
+/** Przepis znika też z planu i zestawów; zapisane listy zakupów pozostają. */
+export const deleteRecipe = (state, id) => ({
+  ...state,
+  recipes: without(state.recipes, id),
+  mealPlan: state.mealPlan.filter((entry) => entry.recipeId !== id),
+  recipeSets: state.recipeSets.map((set) => (set.recipeIds.includes(id) ? { ...set, recipeIds: set.recipeIds.filter((other) => other !== id) } : set)),
+});
+
+export const saveSet = (state, set) => ({ ...state, recipeSets: upsert(state.recipeSets, [set]) });
+export const deleteSet = (state, id) => ({ ...state, recipeSets: without(state.recipeSets, id) });
+export const findSet = (state, name) => state.recipeSets.find((set) => normalized(set.name) === normalized(name));
+/** Dopisuje przepisy do zestawu o tej nazwie, a gdy go nie ma, tworzy nowy. */
+export function addToSet(state, name, recipeIds) {
+  const set = findSet(state, name) ?? { id: newId(), name: name.trim(), recipeIds: [] };
+  return saveSet(state, { ...set, recipeIds: [...new Set([...set.recipeIds, ...recipeIds])] });
+}
 
 export const saveGroup = (state, group) => ({ ...state, substituteGroups: upsert(state.substituteGroups, [group]) });
 export const deleteGroup = (state, id) => ({ ...state, substituteGroups: without(state.substituteGroups, id) });
@@ -175,6 +189,7 @@ export function applyImport(state, data) {
     recipes: upsert(state.recipes, data.recipes),
     shoppingLists: upsert(state.shoppingLists, data.shoppingLists),
     people,
+    recipeSets: upsert(state.recipeSets, data.recipeSets),
     mealPlan: upsert(state.mealPlan, entries),
     goal: data.goal ?? state.goal,
   };

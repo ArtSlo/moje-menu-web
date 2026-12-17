@@ -27,6 +27,7 @@ const FILES = [
   'src/screens/pantry.js',
   'src/screens/planner.js',
   'src/screens/recipes.js',
+  'src/screens/sets.js',
   'src/screens/shopping.js',
   'src/screens/transfer.js',
   'src/store.js',

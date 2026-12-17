@@ -10,7 +10,7 @@ const MAX_PHOTO_BYTES = 5 * 1024 * 1024;
 
 /** Dane aplikacji poza ustawieniami; kształt jest wspólny dla stanu, importu i eksportu. */
 export const EMPTY = Object.freeze({
-  ingredients: [], substituteGroups: [], recipes: [], shoppingLists: [], mealPlan: [], pantry: [], goal: null, people: [], priceHistory: [],
+  ingredients: [], substituteGroups: [], recipes: [], shoppingLists: [], mealPlan: [], pantry: [], goal: null, people: [], priceHistory: [], recipeSets: [],
 });
 
 /** reason: 'not-a-bundle' | 'newer-version' | 'corrupted' */
@@ -92,6 +92,7 @@ function readContent(raw, hasPhoto) {
       tags: unique(list(recipe.tags, string).map((tag) => tag.trim()).filter(Boolean)),
       photo: hasPhoto(recipe.photo) ? recipe.photo : null,
     })),
+    recipeSets: list(raw.recipeSets, (set) => ({ id: text(set.id, 'id'), name: text(set.name, 'nazwa'), recipeIds: unique(list(set.recipeIds, string)) })),
     shoppingLists: list(raw.shoppingLists, (shopping) => ({
       id: text(shopping.id, 'id'), name: text(shopping.name, 'nazwa'), createdAt: notNegative(shopping.createdAt ?? 0, 'czas'),
       items: unique(list(shopping.items, (item) => ({
@@ -178,6 +179,7 @@ export function encodeBundle(part, photos = new Map(), now = Date.now()) {
     goal: data.goal,
     photos: [...photos].map(([name, bytes]) => ({ name, data: toBase64(bytes) })),
     people: data.people,
+    recipeSets: data.recipeSets,
   };
   // Aplikacja na Androida pomija puste pola; null w polu bez wartości domyślnej odrzuciłaby
   return JSON.stringify(content, (_, value) => value ?? undefined);
@@ -207,6 +209,7 @@ export function selectParts(data, parts) {
     goal: parts.has('goal') ? data.goal : null,
     people: withPlan || parts.has('goal') ? data.people : [],
     priceHistory: all ? data.priceHistory : [],
+    recipeSets: parts.has('recipes') ? data.recipeSets : [],
   };
 }
 const usedIngredients = (recipes) => recipes.flatMap((recipe) => recipe.items.map((item) => item.ingredientId));

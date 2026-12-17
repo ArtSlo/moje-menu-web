@@ -59,6 +59,11 @@ export const Progress = ({ value, over, label }) => html`
   <div class=${cx('progress', over && 'over')} role="progressbar" aria-label=${label} aria-valuenow=${Math.round(value * 100)} aria-valuemin="0" aria-valuemax="100">
     <div style=${{ width: `${Math.min(1, Math.max(0, value)) * 100}%` }}></div></div>`;
 
+/** Kręcące się kółko przy trwającej pracy. */
+export const Spinner = () => html`<span class="spinner" aria-hidden="true"></span>`;
+/** Czeka, aż przeglądarka pokaże ostatnie zmiany: długie obliczenia zatrzymują rysowanie ekranu. */
+export const painted = () => new Promise((resolve) => { requestAnimationFrame(() => setTimeout(resolve)); });
+
 // --- Pola ---
 
 export const Field = ({ label, hint, error, children }) => html`
@@ -89,8 +94,8 @@ export const Switch = ({ label, hint, checked, onChange }) => html`
   <label class="switch"><span>${label}${hint && html`<small>${hint}</small>`}</span>
     <input type="checkbox" role="switch" checked=${checked} onChange=${(e) => onChange(e.target.checked)} /></label>`;
 
-export const Chip = ({ selected, onClick, children }) =>
-  html`<button type="button" class="chip" aria-pressed=${String(!!selected)} onClick=${onClick}>${selected && html`<${Icon} name="check" />`}${children}</button>`;
+export const Chip = ({ selected, children, ...props }) =>
+  html`<button type="button" class="chip" aria-pressed=${String(!!selected)} ...${props}>${selected && html`<${Icon} name="check" />`}${children}</button>`;
 
 const STEP = 0.5;
 export const Stepper = ({ value, onChange, min = STEP, label = 'Porcje' }) => html`

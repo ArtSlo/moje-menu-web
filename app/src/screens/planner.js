@@ -1,15 +1,15 @@
-import { useEffect, useMemo, useState } from '../../vendor/preact-htm.js';
+import { useEffect, useMemo, useRef, useState } from '../../vendor/preact-htm.js';
 import * as change from '../domain/changes.js';
 import { addDays, dayLabel, period, shortLabel, today, weekStart } from '../domain/dates.js';
 import {
   MEAL_TYPES, ZERO, addNutrition, byDayOrder, costOf, eatersOf, freshness, isCooked, isEatenBy, isUsable, recipeNutrition, scaleNutrition,
   servingsOf, sumNutrition, totalServings, withServings,
 } from '../domain/model.js';
-import { fitPortions, suggestDay } from '../domain/meals.js';
-import { allPeople, allRecipes, getState, ingredientIndex, recipeIndex, update } from '../store.js';
+import { fitPortions, inSets, suggestDay } from '../domain/meals.js';
+import { allPeople, allRecipes, allSets, getState, ingredientIndex, recipeIndex, setSettings, update } from '../store.js';
 import {
-  Button, Chip, DateField, Dialog, Empty, IconButton, Link, Menu, Screen, Section, Stepper, Switch, TextField,
-  choose, confirmDelete, cx, html, openDialog, toast, useRemembered,
+  Button, Chip, DateField, Dialog, Empty, IconButton, Link, Menu, Screen, Section, Spinner, Stepper, Switch, TextField,
+  choose, confirmDelete, cx, html, openDialog, painted, toast, useRemembered,
 } from '../ui/kit.js';
 import { GoalFields, GoalProgress, MEAL_NAMES, askGoal, costText, detailsText, goalInput, goalText, isGoalBlank, nutritionText, pickRecipe, portions, readGoal } from '../ui/menu.js';
 import { go } from '../ui/router.js';
@@ -220,34 +220,57 @@ export function SuggestScreen({ date, visit }) {
   const { goal } = getState();
   const nutritionOf = (meal) => scaleNutrition(perServing(meal.recipe), meal.servings);
 
-  /** Dobiera posiłki, które nie są zatrzymane; seen to zestawy już pokazane. */
-  const find = (state, currentGoal = goal) => {
-    const kept = state.meals.filter((meal) => state.kept.includes(meal.mealType));
-    const slots = new Set(state.slots.filter((type) => !state.kept.includes(type)));
-    if (!currentGoal || !slots.size) return { ...state, meals: kept };
-    const options = {
-      ...context.options, slots, goal: currentGoal, pantry: state.usePantry ? context.usable : null,
-      fixed: sumNutrition([context.fixed, ...kept.map(nutritionOf)]),
-    };
-    let { seen } = state;
-    let found = suggestDay(allRecipes(), { ...options, seen });
-    if (!found) {
-      // Po przejrzeniu wszystkiego zaczynamy od początku
-      seen = [];
-      found = suggestDay(allRecipes(), options);
-    }
-    return { ...state, seen, meals: [...kept, ...(found ?? [])].sort(byDayOrder) };
-  };
+  const { suggestSets } = getState().settings;
+  const sets = allSets().filter((set) => suggestSets.includes(set.id));
+  const pool = inSets(allRecipes(), sets);
+  const isMissing = (type) => !pool.some((recipe) => recipe.mealType === type);
+  const missing = context.available.filter(isMissing);
+
   const [state, setState] = useRemembered(`suggest ${visit}`, () => {
     const full = goal && context.fixed.kcal >= goal.kcal * FULL_DAY;
     const taken = new Set(context.planned.map(({ entry }) => entry.mealType));
-    return find({ slots: full ? [] : context.available.filter((type) => !taken.has(type)), kept: [], meals: [], seen: [], usePantry: true });
+    return { slots: full ? [] : context.available.filter((type) => !taken.has(type)), kept: [], meals: [], seen: [], usePantry: true, repeating: false, working: true };
   });
-  const restart = (next, newGoal) => setState(find({ ...state, ...next, seen: [] }, newGoal));
+
+  /** Dobiera posiłki, które nie są zatrzymane; seen to zestawy przepisów już pokazane. */
+  const find = (current) => {
+    const kept = current.meals.filter((meal) => current.kept.includes(meal.mealType));
+    const slots = new Set(current.slots.filter((type) => !current.kept.includes(type) && !isMissing(type)));
+    const done = { ...current, working: false, repeating: false };
+    if (!goal || !slots.size) return { ...done, meals: kept };
+    const options = {
+      ...context.options, slots, goal, pantry: current.usePantry ? context.usable : null,
+      fixed: sumNutrition([context.fixed, ...kept.map(nutritionOf)]),
+    };
+    const next = suggestDay(pool, { ...options, seen: current.seen });
+    // Po przejrzeniu wszystkiego zaczynamy od początku
+    const repeating = !next && current.seen.length > 0;
+    const found = repeating ? suggestDay(pool, options) : next;
+    return { ...done, repeating, seen: repeating ? [] : current.seen, meals: [...kept, ...(found ?? [])].sort(byDayOrder) };
+  };
+  // Najpierw rysujemy "Układam", potem liczymy. Każda zmiana w trakcie zaczyna liczenie od nowa, już z nowym wyborem.
+  const latest = useRef(find);
+  latest.current = find;
+  useEffect(() => {
+    if (!state.working) return undefined;
+    let cancelled = false;
+    painted().then(() => cancelled || setState(latest.current(state)));
+    return () => { cancelled = true; };
+  }, [state]);
+
+  const restart = (next) => setState({ ...state, ...next, seen: [], working: true });
   const toggleSlot = (type) => restart({
     slots: state.slots.includes(type) ? state.slots.filter((other) => other !== type) : [...state.slots, type], kept: state.kept.filter((other) => other !== type),
     meals: state.meals.filter((meal) => meal.mealType !== type),
   });
+  const chooseSets = (ids) => {
+    setSettings({ suggestSets: ids });
+    restart({});
+  };
+  const toggleSet = (id) => {
+    const ids = sets.map((set) => set.id);
+    chooseSets(ids.includes(id) ? ids.filter((other) => other !== id) : [...ids, id]);
+  };
   const rerolled = state.meals.filter((meal) => !state.kept.includes(meal.mealType));
   const total = sumNutrition([context.fixed, ...state.meals.map(nutritionOf)]);
 
@@ -272,7 +295,7 @@ export function SuggestScreen({ date, visit }) {
     const answer = await askGoal(goal);
     if (!answer) return;
     await update((s) => ({ ...s, goal: answer.goal }));
-    restart({}, answer.goal);
+    restart({});
   };
 
   const title = dayLabel(date);
@@ -281,16 +304,22 @@ export function SuggestScreen({ date, visit }) {
     Aby ułożyć dzień, podaj najpierw dzienny cel kalorii. Makroskładniki są opcjonalne, ale poprawiają dobór.<//><//>`;
   return html`
     <${Screen} title=${title} parent="/plan" footer=${html`
-      <${Button} disabled=${!rerolled.length} onClick=${() => setState(find({ ...state, seen: [...state.seen, new Set(rerolled.map((meal) => meal.recipe.id))] }))}>Inna propozycja<//>
-      <${Button} kind="filled" disabled=${!state.meals.length} onClick=${addToPlan}>Dodaj do planu<//>`}>
-      <div class="chips wrap">${context.available.map((type) => html`<${Chip} key=${type} selected=${state.slots.includes(type)} onClick=${() => toggleSlot(type)}>${MEAL_NAMES[type]}<//>`)}
+      <${Button} disabled=${state.working || !rerolled.length} aria-busy=${String(state.working)} onClick=${() => setState({ ...state, working: true, seen: [...state.seen, new Set(rerolled.map((meal) => meal.recipe.id))] })}>
+        ${state.working ? html`<${Spinner} /> Układam…` : 'Inna propozycja'}<//>
+      <${Button} kind="filled" disabled=${state.working || !state.meals.length} onClick=${addToPlan}>Dodaj do planu<//>`}>
+      <div class="chips wrap">${context.available.map((type) => html`<${Chip} key=${type} selected=${!missing.includes(type) && state.slots.includes(type)} disabled=${missing.includes(type)} onClick=${() => toggleSlot(type)}>${MEAL_NAMES[type]}<//>`)}
         ${context.usable.length > 0 && html`<${Chip} selected=${state.usePantry} onClick=${() => restart({ usePantry: !state.usePantry })}>Z tego, co mam<//>`}</div>
+      ${allSets().length > 0 && html`<div class="stack" role="group" aria-label="Przepisy do propozycji"><small>Przepisy do propozycji</small>
+        <div class="chips wrap"><${Chip} selected=${!sets.length} onClick=${() => chooseSets([])}>Wszystkie<//>
+          ${allSets().map((set) => html`<${Chip} key=${set.id} selected=${sets.includes(set)} onClick=${() => toggleSet(set.id)}>${set.name}<//>`)}</div></div>`}
+      ${missing.length > 0 && html`<p class="small">W wybranych zestawach nie ma przepisów na: ${missing.map((type) => MEAL_NAMES[type]).join(', ')}.</p>`}
       <button type="button" class="button outlined goal-button" onClick=${setGoal}><span>Dzienny cel: ${goalText(goal).main}</span></button>
+      <div role="status">${state.working && html`<p class="working"><${Spinner} /> Układam propozycję…</p>`}</div>
       ${context.planned.map(({ entry, recipe }) => html`<div class="card" key=${entry.id}><small class="accent">${MEAL_NAMES[entry.mealType]} · już w planie</small><p>${recipe.name}</p></div>`)}
-      ${!state.slots.length && html`<p>Zaznacz u góry posiłki, które chcesz ułożyć.</p>`}
+      ${!state.working && !state.slots.length && html`<p>Zaznacz u góry posiłki, które chcesz ułożyć.</p>`}
       ${state.meals.map((meal) => {
         const kept = state.kept.includes(meal.mealType);
-        return html`<div class="card" key=${meal.mealType}><small class="accent">${MEAL_NAMES[meal.mealType]}</small>
+        return html`<div class="card" inert=${state.working} key=${meal.mealType}><small class="accent">${MEAL_NAMES[meal.mealType]}</small>
           <${Link} to=${`/przepis/${meal.recipe.id}`}>${meal.recipe.name}<//>
           <p class="small">${nutritionText(nutritionOf(meal))}</p>
           <div class="split"><span>Porcje</span>
@@ -302,6 +331,7 @@ export function SuggestScreen({ date, visit }) {
       ${state.meals.length > 0 && others.map((day) => html`<div class="card" key=${day.person.id}><h3>${day.person.name}</h3>
         ${state.meals.map((meal) => html`<p>${MEAL_NAMES[meal.mealType]}: ${day.servings.has(meal.mealType) ? portions(day.servings.get(meal.mealType)) : 'ma już inny posiłek'}</p>`)}
         <p class="small">Razem: ${nutritionText(day.total)}</p>${day.person.goal && html`<p class="small">Cel: ${goalText(day.person.goal).main}</p>`}</div>`)}
+      ${state.repeating && html`<p class="small">To już wszystkie propozycje z tych przepisów. Pokazuję je od początku.</p>`}
       ${state.meals.length > 0 && html`<p class="small">Kłódka zatrzymuje posiłek, gdy prosisz o inną propozycję. Dotknij przepisu, aby go obejrzeć.</p>`}
     <//>`;
 }

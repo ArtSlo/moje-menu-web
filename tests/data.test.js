@@ -140,3 +140,21 @@ test('kod kreskowy należy do jednego składnika', () => {
   assert.equal(change.findByBarcode(s, '1').id, 'b');
   assert.equal(s.ingredients[0].barcodes.length, 0);
 });
+
+test('zestawy: dopisywanie, usuwanie przepisu, zapis i scalanie po nazwie', async () => {
+  let data = state({ recipes: [recipe('a', []), recipe('b', [])] });
+  data = change.addToSet(change.addToSet(data, ' Szybkie ', ['a']), 'szybkie', ['b', 'a']);
+  assert.deepEqual(data.recipeSets.map(({ name, recipeIds }) => [name, recipeIds]), [['Szybkie', ['a', 'b']]]);
+  assert.deepEqual((await decode(encodeBundle(data))).recipeSets, data.recipeSets);
+  assert.equal(selectParts(data, new Set(['mealPlan'])).recipeSets.length, 0);
+
+  const incoming = (recipeIds, name = 'SZYBKIE') => state({ recipeSets: [{ id: 'x', name, recipeIds }] });
+  const same = planImport(state({ recipeSets: [{ ...data.recipeSets[0], recipeIds: ['b', 'a'] }] }), data, 'mine');
+  assert.deepEqual([same.stats.recipeSets.unchanged, same.toSave.recipeSets], [1, []]);
+  const [replaced] = planImport(incoming(['b', 'obcy']), data, 'theirs').toSave.recipeSets;
+  assert.deepEqual(replaced, { id: data.recipeSets[0].id, name: 'SZYBKIE', recipeIds: ['b'] });
+  assert.equal(change.applyImport(data, planImport(incoming(['a'], 'Nowy'), data, 'mine').toSave).recipeSets.length, 2);
+
+  assert.deepEqual(change.deleteRecipe(data, 'a').recipeSets[0].recipeIds, ['b']);
+  assert.equal(change.deleteSet(data, data.recipeSets[0].id).recipes.length, 2);
+});
